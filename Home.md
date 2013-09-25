@@ -1,0 +1,1 @@
+Welcome to the adapt-it-mobile wiki!
