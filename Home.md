@@ -11,6 +11,9 @@ These links are for those who are using Adapt It Mobile for translation.
 ### Developers
 These links are for those who would like to help build Adapt It Mobile.
 
+* [Localizing the Adapt It Mobile User Interface](https://github.com/eb1/adapt-it-mobile/wiki/Localizing-the-Adapt-It-Mobile-User-Interface)
+* [Creating Graphics for Adapt It Mobile](https://github.com/eb1/adapt-it-mobile/wiki/Creating-Graphics-for-Adapt-It-Mobile)
 * [Developing Adapt It Mobile on Linux](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Linux)
 * [Developing Adapt It Mobile on OS X](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-OS-X)
 * [Developing Adapt It Mobile on Windows](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Windows)
+
