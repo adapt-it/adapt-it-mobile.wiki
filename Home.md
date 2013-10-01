@@ -1,1 +1,16 @@
-Welcome to the adapt-it-mobile wiki!
+Welcome to the adapt-it-mobile wiki! 
+
+### Using Adapt It Mobile
+
+These links are for those who are using Adapt It Mobile for translation.
+
+* Nothing to see here... yet. :-)
+
+***
+
+### Developers
+These links are for those who would like to help build Adapt It Mobile.
+
+* [Developing Adapt It Mobile on Linux](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Linux)
+* [Developing Adapt It Mobile on OS X](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-OS-X)
+* [Developing Adapt It Mobile on Windows](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Windows)
