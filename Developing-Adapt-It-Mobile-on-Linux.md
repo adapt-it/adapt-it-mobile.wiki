@@ -1,6 +1,20 @@
-Basic steps to setting up your machine to develop Adapt It Mobile on Linux:
+Following are the basic steps to setting up your machine to develop Adapt It Mobile on Linux (for the Android platform). This is for Ubuntu 13.10; other distros might need other steps.
 
-1. Open a Terminal window and type in the following commands to install the bulk of the tools you’ll need and clone the Adapt It Mobile source into the ~/projects directory (you can substitute another directory if desired):
+1.  Open a browser window and navigate to http://nodejs.org. On that page, click the INSTALL button and save the file node-v0.10.22.tar.gz to your Downloads directory.
+
+2.  Open the file node-v0.10.22.tar.gz with Archive Manager and extract the contents into your home directory.
+
+3.  Open a Terminal window and type the following commands to install node.js: 
+
+`cd ~/node-v0.10.22`
+
+`./configure`
+
+`make`
+
+`sudo make install`
+
+4.  In the Terminal window type in the following commands to install the bulk of the tools you’ll need and clone the Adapt It Mobile source into the ~/projects directory (you can substitute another directory if desired):
 
 `sudo apt-get update -y`
 
@@ -10,17 +24,17 @@ Basic steps to setting up your machine to develop Adapt It Mobile on Linux:
 
 `sudo npm update`
 
-`mkdir -p ~/projects`
+`mkdir -p ~/dev`
 
-`cd ~/projects`
+`cd ~/dev`
 
 `git clone https://github.com/eb1/adapt-it-mobile.git`
 
-2. In that same Terminal window, check to see if there is a version of the Java developer kit (JDK) installed, and if so, what version:
+5.  In that same Terminal window, check to see if there is a version of the Java developer kit (JDK) installed, and if so, what version:
 
 `java -version`
 
-3. If there is no Java installed or if it’s the older 1.6.x version (which is unfortunately the target for a lot of security exploits), you’ll want to install the newer 1.7.x version. In the Terminal window, type the following:
+6. If there is no Java installed or if it’s the older 1.6.x version (which is unfortunately the target for a lot of security exploits), you’ll want to install the newer 1.7.x version. In the Terminal window, type the following:
 
 `sudo add-apt-repository ppa:webupd8team/java`
 
@@ -34,23 +48,53 @@ Basic steps to setting up your machine to develop Adapt It Mobile on Linux:
 
 `sudo update-java-alternatives -s java-7-oracle`
 
-4. Back in the Terminal window, download and install the Android SDK:
+7.  Back in the Terminal window, download and install the Android SDK. Note that the last command in this section (android update sdk) installs EVERYTHING, with all that implies – lots of disk space and lots of time. You have been warned.
 
 `wget http://dl.google.com/android/android-sdk_r22.2.1-linux.tgz`
 
 `cd ~`
 
-`tar zxfp projects/android-sdk_r22.2.1-linux.tgz`
+`tar zxfp dev/android-sdk_r22.2.1-linux.tgz`
 
 `cd ~/android-sdk-linux`
 
 `tools/android update sdk --no-ui`
 
-5. [Optional] Install Eclipse. In the Terminal window, type the following:
+Next, update the environment variables on your system so that Android will work properly. In the Terminal window, type the following:
 
-`sudo apt-get install eclipse`
+`sudo gedit ~/.profile`
 
-6. [Optional] Schedule a cron job to regularly update the npm packages. These are not updated automatically, but a call to “npm update” will update them. Add this call to your daily cron tasks by doing the following:
+In the .profile file, add the following 2 lines:
+
+`PATH=$PATH:$HOME/android-sdk-linux/tools:$HOME/android-sdk-linux/platform-tools`
+
+`ANDROID_HOME=$HOME/android-sdk-linux`
+
+Save the file and exit gedit, then log out / log back in. Open up a Terminal window and type “android” – you should see the android SDK manager window open up if the path is pointing to the correct directory.
+
+8.  [amd64 builds of Ubuntu] Android's build process looks for some 32-bit libraries, that need to be manually added for 64-bit flavors of Ubuntu. The libraries you need depend on which version of Ubuntu you're running on.
+
+For Ubuntu 13.04 and earlier (source: http://askubuntu.com/questions/147400/problems-with-eclipse-and-android-sdk):
+
+`sudo apt-get update`
+
+`sudo apt-get install ia32-libs`
+
+For Ubuntu 13.10 (source: http://askubuntu.com/a/165536/1599):
+
+`sudo apt-get update`
+
+`sudo apt-get install libc6:i386 libstdc++6:i386 zlib1g:i386`
+
+9.  [Optional] Install the Eclipse IDE and Android plugin. In the Terminal window, type the following:
+
+`sudo apt-get install eclipse-platform`
+
+`eclipse`
+
+Click OK to accept the default workspace location; once Eclipse finishes launching, follow the instructions on [http://developer.android.com/sdk/installing/installing-adt.html](http://developer.android.com/sdk/installing/installing-adt.html) to install the Android plugin.
+
+10.  [Optional] Schedule a cron job to regularly update the npm packages. These are not updated automatically, but a call to “npm update” will update them. Add this call to your daily cron tasks by doing the following:
 a. In the Terminal window, type:
 
 `crontab -e`
