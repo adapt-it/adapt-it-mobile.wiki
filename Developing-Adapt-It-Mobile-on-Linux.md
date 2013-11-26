@@ -6,99 +6,99 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
 3.  Open a Terminal window and type the following commands to install node.js: 
 
-`cd ~/node-v0.10.22`
+    `cd ~/node-v0.10.22`
 
-`./configure`
+    `./configure`
 
-`make`
+    `make`
 
-`sudo make install`
+    `sudo make install`
 
 4.  In the Terminal window type in the following commands to install the bulk of the tools you’ll need and clone the Adapt It Mobile source into the ~/projects directory (you can substitute another directory if desired):
 
-`sudo apt-get update -y`
+    `sudo apt-get update -y`
 
-`sudo apt-get install git npm inkscape -y`
+    `sudo apt-get install git npm inkscape -y`
 
-`sudo npm install -gf cordova i18next i18next-conv`
+    `sudo npm install -gf cordova i18next i18next-conv`
 
-`sudo npm update`
+    `sudo npm update`
 
-`mkdir -p ~/dev`
+    `mkdir -p ~/dev`
 
-`cd ~/dev`
+    `cd ~/dev`
 
-`git clone https://github.com/eb1/adapt-it-mobile.git`
+    `git clone https://github.com/eb1/adapt-it-mobile.git`
 
 5.  In that same Terminal window, check to see if there is a version of the Java developer kit (JDK) installed, and if so, what version:
 
-`java -version`
+    `java -version`
 
 6. If there is no Java installed or if it’s the older 1.6.x version (which is unfortunately the target for a lot of security exploits), you’ll want to install the newer 1.7.x version. In the Terminal window, type the following:
 
-`sudo add-apt-repository ppa:webupd8team/java`
+    `sudo add-apt-repository ppa:webupd8team/java`
 
-`sudo apt-get update`
+    `sudo apt-get update`
 
-`sudo apt-get purge oracle-java6-installer`
+    `sudo apt-get purge oracle-java6-installer`
 
-`sudo apt-get install oracle-java7-installer`
+    `sudo apt-get install oracle-java7-installer`
 
-`sudo apt-get install openjdk-6-jdk`
+    `sudo apt-get install openjdk-6-jdk`
 
-`sudo update-java-alternatives -s java-7-oracle`
+    `sudo update-java-alternatives -s java-7-oracle`
 
 7.  Back in the Terminal window, download and install the Android SDK. Note that the last command in this section (android update sdk) installs EVERYTHING, with all that implies – lots of disk space and lots of time. You have been warned.
 
-`wget http://dl.google.com/android/android-sdk_r22.2.1-linux.tgz`
+    `wget http://dl.google.com/android/android-sdk_r22.2.1-linux.tgz`
 
-`cd ~`
+    `cd ~`
 
-`tar zxfp dev/android-sdk_r22.2.1-linux.tgz`
+    `tar zxfp dev/android-sdk_r22.2.1-linux.tgz`
 
-`cd ~/android-sdk-linux`
+    `cd ~/android-sdk-linux`
 
-`tools/android update sdk --no-ui`
+    `tools/android update sdk --no-ui`
 
-Next, update the environment variables on your system so that Android will work properly. In the Terminal window, type the following:
+    Next, update the environment variables on your system so that Android will work properly. In the Terminal window, type the following:
 
-`sudo gedit ~/.profile`
+    `sudo gedit ~/.profile`
 
-In the .profile file, add the following 2 lines:
+    In the .profile file, add the following 2 lines:
 
-`PATH=$PATH:$HOME/android-sdk-linux/tools:$HOME/android-sdk-linux/platform-tools`
+    `PATH=$PATH:$HOME/android-sdk-linux/tools:$HOME/android-sdk-linux/platform-tools`
 
-`ANDROID_HOME=$HOME/android-sdk-linux`
+    `ANDROID_HOME=$HOME/android-sdk-linux`
 
-Save the file and exit gedit, then log out / log back in. Open up a Terminal window and type “android” – you should see the android SDK manager window open up if the path is pointing to the correct directory.
+    Save the file and exit gedit, then log out / log back in. Open up a Terminal window and type “android” – you should see the android SDK manager window open up if the path is pointing to the correct directory.
 
 8.  [amd64 builds of Ubuntu] Android's build process looks for some 32-bit libraries, that need to be manually added for 64-bit flavors of Ubuntu. The libraries you need depend on which version of Ubuntu you're running on.
 
-For Ubuntu 13.04 and earlier (source: http://askubuntu.com/questions/147400/problems-with-eclipse-and-android-sdk):
+    For Ubuntu 13.04 and earlier (source: http://askubuntu.com/questions/147400/problems-with-eclipse-and-android-sdk):
 
-`sudo apt-get update`
+    `sudo apt-get update`
 
-`sudo apt-get install ia32-libs`
+    `sudo apt-get install ia32-libs`
 
-For Ubuntu 13.10 (source: http://askubuntu.com/a/165536/1599):
+    For Ubuntu 13.10 (source: http://askubuntu.com/a/165536/1599):
 
-`sudo apt-get update`
+    `sudo apt-get update`
 
-`sudo apt-get install libc6:i386 libstdc++6:i386 zlib1g:i386`
+    `sudo apt-get install libc6:i386 libstdc++6:i386 zlib1g:i386`
 
 9.  [Optional] Install the Eclipse IDE and Android plugin. In the Terminal window, type the following:
 
-`sudo apt-get install eclipse-platform`
+    `sudo apt-get install eclipse-platform`
 
-`eclipse`
+    `eclipse`
 
-Click OK to accept the default workspace location; once Eclipse finishes launching, follow the instructions on [http://developer.android.com/sdk/installing/installing-adt.html](http://developer.android.com/sdk/installing/installing-adt.html) to install the Android plugin.
+    Click OK to accept the default workspace location; once Eclipse finishes launching, follow the instructions on [http://developer.android.com/sdk/installing/installing-adt.html](http://developer.android.com/sdk/installing/installing-adt.html) to install the Android plugin.
 
 10.  [Optional] Schedule a cron job to regularly update the npm packages. These are not updated automatically, but a call to “npm update” will update them. Add this call to your daily cron tasks by doing the following:
-a. In the Terminal window, type:
+    a. In the Terminal window, type:
 
-`crontab -e`
+    `crontab -e`
 
-b. This will bring up a crontab file in your default editor. Add the following line to your crontab file, then save and exit:
+    b. This will bring up a crontab file in your default editor. Add the following line to your crontab file, then save and exit:
 
-`@daily npm update`
+    `@daily npm update`
