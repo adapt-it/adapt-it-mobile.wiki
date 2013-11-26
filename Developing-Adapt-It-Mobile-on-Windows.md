@@ -26,9 +26,9 @@ Some basic steps for getting set up to develop Adapt It Mobile on a Windows mach
 
 10. Download and install the Windows Phone SDKs:
 
-    * Windows Phone 7: http://www.microsoft.com/en-us/download/details.aspx?id=27570
+    Windows Phone 7: http://www.microsoft.com/en-us/download/details.aspx?id=27570
 
-    * Windows Phone 8 (requires Windows 8): http://www.microsoft.com/en-us/download/details.aspx?id=35471
+    Windows Phone 8 (requires Windows 8): http://www.microsoft.com/en-us/download/details.aspx?id=35471
 
 11. [Optional] Download and install Inkscape from http://inkscape.org/
 
