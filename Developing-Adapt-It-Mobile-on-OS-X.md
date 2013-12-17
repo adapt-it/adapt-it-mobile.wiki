@@ -7,25 +7,17 @@ Basic steps to getting started with Adapt It Mobile development on OS X. Note th
 
     `sudo npm update`
 
-3. In that same Terminal window, check to see if there is a version of the Java developer kit (JDK) installed, and if so, what version:
+3. Download and install GitHub for Mac from: https://github.com.
 
-    `java -version`
+4. While on the https://github.com web page, sign up for an account on GitHub and log in.
 
-4. If there is no Java installed or if it’s the older 1.6.x version (which is unfortunately the target for a lot of security exploits), you’ll want to install the newer 1.7.x version. Download and install the Java JDK (not the JRE) from: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+5. Go to the github page for adapt-it-mobile: https://github.com/eb1/adapt-it-mobile. On that page, click on the Fork button. 
 
-5. Download and install GitHub for Mac from: https://github.com.
+6. On the github web page for adapt-it-mobile, click on the Clone in Desktop button. Your browser should ask if you want to launch the GitHub app. Let it do so. Follow the prompts in the GitHub app to select a directory to store the copy of adapt-it-mobile. 
 
-6. While on the https://github.com web page, sign up for an account on GitHub and log in.
+7. [Optional] Download and install Inkscape from http://inkscape.org/
 
-7. Go to the github page for adapt-it-mobile: https://github.com/eb1/adapt-it-mobile. On that page, click on the Fork button. 
-
-8. On the github web page for adapt-it-mobile, click on the Clone in Desktop button. Your browser should ask if you want to launch the GitHub app. Let it do so. Follow the prompts in the GitHub app to select a directory to store the copy of adapt-it-mobile. 
-
-9. Download and install the Android SDK from: https://developer.android.com/sdk/index.html.
-
-10. [Optional] Download and install Inkscape from http://inkscape.org/
-
-11. [Optional] Schedule a launchd job to regularly update the npm packages (cordova, i18next and i18next-conv). 
+8. [Optional] Schedule a launchd job to regularly update the npm packages (cordova, i18next and i18next-conv). 
 
     a. In the Terminal window, cd into the the adapt-it-mobile folder you cloned from GitHub.
 
