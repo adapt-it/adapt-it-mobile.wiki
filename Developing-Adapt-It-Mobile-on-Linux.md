@@ -44,8 +44,6 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
     `sudo apt-get install oracle-java7-installer`
 
-    `sudo apt-get install openjdk-6-jdk`
-
     `sudo update-java-alternatives -s java-7-oracle`
 
 7.  Back in the Terminal window, download and install the Android SDK. Note that the last command in this section (android update sdk) installs EVERYTHING, with all that implies – lots of disk space and lots of time. You have been warned.
