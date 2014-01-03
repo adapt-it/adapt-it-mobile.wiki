@@ -14,7 +14,7 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
     `sudo make install`
 
-4.  In the Terminal window type in the following commands to install the bulk of the tools you’ll need and clone the Adapt It Mobile source into the ~/projects directory (you can substitute another directory if desired):
+4.  In the Terminal window type in the following commands to install the bulk of the tools you’ll need and clone the Adapt It Mobile source into the ~/dev directory (you can substitute another directory if desired):
 
     `sudo apt-get update -y`
 
