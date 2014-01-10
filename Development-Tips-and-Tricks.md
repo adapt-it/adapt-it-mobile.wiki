@@ -2,6 +2,7 @@ This topic contains tips and tricks that might come in handy while developing ad
 
 ### Installing Android debug modules
 The PhoneGap Build service currently produces output for iOS, Android and Windows Phone. To test out the Android output (.apk file), perform the following steps:
+
 1. Download the .apk file from either the PG build's dashboard page or its external shared page.
 
 2. Open up the Android Virtual Device Manager, select a virtual device and click Start...
