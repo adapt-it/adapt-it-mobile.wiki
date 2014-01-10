@@ -3,7 +3,7 @@ This wiki page is meant as a holding place for troubleshooting your development 
 ***
 
 ## Blank / Grey startup page in Chrome
-### ## Symptoms: 
+### Symptoms: 
 When opening index.html in Google Chrome, you're greeted with a grey blank screen. If you right-mouse click and select Inspect Element, you'll note that there are 3 security-related exceptions being thrown.
 
 ### Solutions:
