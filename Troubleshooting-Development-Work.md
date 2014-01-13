@@ -31,3 +31,10 @@ cordova platform remove ios
 cordova platform add ios
 cordova build ios
 ```
+
+## Unable to compile from Xcode
+### Symptoms: 
+The iOS platform of the project will compile fine from the OSX terminal, but generates "missing header" errors when you attempt to compile it from within Xcode.
+
+### Solutions:
+If you have compilation problems related to missing headers, the build products should build into the same build directory. You may need to set the preference "Xcode Preferences -> Locations -> Derived Data -> Advanced…" to "Unique". This is the default setting for Xcode on a fresh new install, if you upgraded from older versions of Xcode, you might have a legacy preference in there that you need to update.
