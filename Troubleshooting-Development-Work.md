@@ -9,3 +9,25 @@ When opening index.html in Google Chrome, you're greeted with a grey blank scree
 ### Solutions:
 * Open index.html in another browser -- Safari or Firefox, for example.
 * Open Chrome with the flag "--allow-file-access-from-files". This can be done by right-mouse clicking on the Google Chrome icon (Windows) > selecting Properties > clicking the Shortcut tab > adding --allow-file-access-from-files to the Target field > clicking Apply > relaunching Chrome > re-opening index.html (or dragging index.html into the open Chrome browser window).
+
+## Compiler error in events.js
+### Symptoms:
+When compiling via the command line (`cordova build ios` for example), a compilation error occurs in events.js similar to the following:
+
+```
+events.js:72
+       throw er; // Unhandled 'error' event
+             ^
+Error: spawn ENOENT
+   at errnoException (child_process.js:980:11)
+   at Process.ChildProcess._handle.onexit (child_process.js:771:34)
+```
+
+### Solutions:
+Mike was able to fix this by deleting and rebuilding the platform. For iOS, the commands were as follows:
+
+```
+cordova platform remove ios
+cordova platform add ios
+cordova build ios
+```
