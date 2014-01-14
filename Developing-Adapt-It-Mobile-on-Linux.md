@@ -28,7 +28,7 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
     `cd ~/dev`
 
-    `git clone https://github.com/eb1/adapt-it-mobile.git`
+    `git clone https://github.com/adapt-it/adapt-it-mobile.git`
 
 5.  In that same Terminal window, check to see if there is a version of the Java developer kit (JDK) installed, and if so, what version:
 
