@@ -84,13 +84,7 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
     `sudo apt-get install libc6:i386 libstdc++6:i386 zlib1g:i386`
 
-9.  [Optional] Install the Eclipse IDE and Android plugin. In the Terminal window, type the following:
-
-    `sudo apt-get install eclipse-platform`
-
-    `eclipse`
-
-    Click OK to accept the default workspace location; once Eclipse finishes launching, follow the instructions on [http://developer.android.com/sdk/installing/installing-adt.html](http://developer.android.com/sdk/installing/installing-adt.html) to install the Android plugin.
+9.  [Optional] Install the Brackets editor. Open an internet browser and go to: [http://download.brackets.io/](http://download.brackets.io/). Click on the Download Brackets button to download Brackets on your computer. If prompted, open the .deb file in the Ubuntu Software Center or Package Manager (if you are not prompted, you will need to open the .deb file manually) and install Brackets on your computer.
 
 10.  [Optional] Schedule a cron job to regularly update the npm packages. These are not updated automatically, but a call to “npm update” will update them. Add this call to your daily cron tasks by doing the following:
     a. In the Terminal window, type:
@@ -99,4 +93,4 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
     b. This will bring up a crontab file in your default editor. Add the following line to your crontab file, then save and exit:
 
-    `@daily npm update`
+    `@daily npm update -g cordova`
