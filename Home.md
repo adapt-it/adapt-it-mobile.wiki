@@ -17,6 +17,7 @@ These links are for those who would like to help build Adapt It Mobile.
 * [Developing Adapt It Mobile on OS X](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-OS-X)
 * [Developing Adapt It Mobile on Windows](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Windows)
 * [Getting Started with the code] (https://github.com/adapt-it/adapt-it-mobile/wiki/Getting-started-with-the-AIM-code)
+* [Compiling locally] (https://github.com/adapt-it/adapt-it-mobile/wiki/Compiling-the-code-locally)
 * [Tips and Tricks] (https://github.com/eb1/adapt-it-mobile/wiki/Development-Tips-and-Tricks)
 * [Troubleshooting](https://github.com/eb1/adapt-it-mobile/wiki/Troubleshooting-Development-Work)
 
