@@ -1,0 +1,36 @@
+This topic contains some of the ways that you can test out adapt-it-mobile.
+
+## Running in a web browser
+To test out adapt-it-mobile in a browser, double-click on the file index.html, located in the folder adapt-it-mobile/www.
+
+**Note**: If the file opens up the Chrome browser and you see a blank grey screen, you'll need to open the file up in another browser. Safari or FireFox will work fine.
+
+## Live Preview in Brackets
+
+Brackets has a "Live Preview" feature that will let you work in html / js / css files and see the results in a browser window that's synched with the code. To view the code in live preview mode:
+
+1. Open the file index.html under adapt-it-mobile/www in the Brackets editor (i.e., select it in the left hand column so that it shows up as the active file being edited).
+
+2. Click on the "lightning bolt" icon in the right hand column of the editor. You should see the web browser launch with the index.html page open. You can open up the www/res/css/styles.css file and the web browser will highlight the element you select in the Brackets editor.
+
+**Notes**
+
+- Live Preview did not work for me out of the box on a Linux port. I needed to install Chromium, and then Live Preview worked for me.
+- If you see a blank grey screen... yes, you guessed it, Brackets uses Chrome / Chromium for live preview. You can try the flag listed in the [troubleshooting topic](https://github.com/adapt-it/adapt-it-mobile/wiki/Troubleshooting-Development-Work#blank--grey-startup-page-in-chrome); if that doesn't work, Live Preview might not be an option.
+
+## Running in an Emulator
+Once you have compiled adapt-it-mobile locally (or have downloaded the app from the PhoneGap Build service), you can run the code in an emulator.
+
+### Android
+
+1. Make sure you have created at least one Android Virtual Device. This can be done in two ways:
+  - from the AVD Manager UI: [Instructions](http://developer.android.com/tools/devices/managing-avds.html)
+  - from the command line: [Instructions](http://developer.android.com/tools/devices/managing-avds-cmdline.html)
+2. From the command line, CD into the adapt-it-mobile directory.
+3. Enter in the following command: `cordova emulate android`.
+
+### iOS
+
+1. From the command line, CD into the adapt-it-mobile directory.
+2. Enter in the following command: `cordova emulate ios`.
+
