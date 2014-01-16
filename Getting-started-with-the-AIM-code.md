@@ -1,4 +1,4 @@
-## Code organization
+### Code organization
 The adapt-it-mobile project repository is organized in the standard PhoneGap / Cordova 3.x directory layout as it exists _before_ creating local platforms. This is to account for differences in intermediate files when you create a local build, as well as to allow the PhoneGap Build service to hook into our repository.
 
 Development efforts will be focused on the files in the **www** directory. This directory contains platform-generic html, css, js, resources and test files. Some files and directories of note:
@@ -25,7 +25,7 @@ Development efforts will be focused on the files in the **www** directory. This 
 
 - **tpl directory**: this contains the html templates that get compiled into "real" html and swapped in and out of the main index.html page. We use a library called handlebars.js to do the compiling; the work is controlled by the various javascript files in the code.
 
-## Opening the code in Brackets
+### Opening the code in Brackets
 We are currently using the open source editor [Brackets](http://brackets.io/) for development, as it fits the workflow for cross-platform web / mobile development pretty well. After installing Brackets -- and setting up your system for developing adapt-it-mobile -- you can open the source code by doing the following:
 
 1. Launch Brackets.
