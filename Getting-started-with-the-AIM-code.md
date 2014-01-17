@@ -8,20 +8,22 @@ Development efforts will be focused on the files in the **www** directory. This 
 - **index.html**: this file is the landing point for the adapt-it-mobile app. It's mostly empty, as the other parts of the code (app.js, router.js) will swap pieces of HTML in and out of this page at runtime.
 
 - **js directory**: this directory contains the javascript "code" part of the application. We are using [backbone.js](http://backbonejs.org/) to give us a model - view/controller pattern, and [require.js](http://requirejs.org/) to handle javascript dependencies. Some highlights:
-
   - **app.js**: the landing page that glues the parts together.
-
   - **router.js**: handles the routing between pages.
-
   - **models**: contains both json (remote) and memory versions of the model. The memory versions are used for testing, and return some static data for Ruth.
-
   - **utils**: contains any utility functions (currently only a page slider utility).
-
   - **views**: contains view/controller classes
 
-- **lib directory**: this contains the 3rd party javascript libraries we rely on.
+- **lib directory**: this contains the 3rd party javascript libraries we rely on:
+  - [backbone.js](http://backbonejs.org/): for Model / View/Controller framework
+  - [fastclick.js](https://github.com/ftlabs/fastclick): html tweak to speed up the click response on mobile browsers
+  - [handlebars.js](http://handlebarsjs.com/): html templating support
+  - [jquery.js](http://jquery.com/): document object model (DOM) manipulation, event handling, etc.
+  - [require.js](http://requirejs.org/): dependency management
+  - [text.js](https://github.com/requirejs/text): for loading text resources (the html templates compiled by handlebars)
+  - [underscore.js](http://underscorejs.org/): for generating unique Ids
 
-- **res directory**: this contains the css, icons and images we rely on. The styling framework [Topcoat](http://topcoat.io/) library also resides in here. 
+- **res directory**: this contains the css, icons and images we rely on. The styling framework [Topcoat](http://topcoat.io/) library also resides in here, as does our [icomatic](http://www.icomatic.io/) icon buttons used to create / remove phrases, placeholders and retranslations.
 
 - **tpl directory**: this contains the html _templates_ that get compiled into "real" html and swapped in and out of the main index.html page. We use a library called [handlebars.js](http://handlebarsjs.com/) to do the compiling; the work is controlled by the various javascript files in the code.
 
