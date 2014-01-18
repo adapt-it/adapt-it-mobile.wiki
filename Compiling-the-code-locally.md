@@ -11,9 +11,13 @@ Having said that, there are some conditions where you would want to compile and 
 To compile the code locally, you will need to create the platform you want to test on. Perform the following steps to create the platform and compile the code locally:
 
 1. Open up a command line window and CD into the adapt-it-mobile directory.
-2. In the command line window, type `cordova platform add <platform>`, where <platform> is either ios, android, wp7 or wp8.
-  - **Troubleshooting**: if you get an error about a missing .json file in a plugins directory, you'll need to create a subdirectory of adapt-it-mobile called "plugins" and retry step 2.
-3. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
+2. In the command line window, create two subdirectories of adapt-it-mobile with the names "platforms" and "plugins":
+  ``` 
+    $ mkdir platforms
+    $ mkdir plugins
+  ```
+3. In the command line window, type `cordova platform add <platform>`, where <platform> is either ios, android, wp7 or wp8.
+4. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
 
-Subsequent local builds do not need to create the platform; a simple CD into the adapt-it-mobile directory followed by a call to `cordova build` will rebuild the app.
+***Note***: subsequent local builds do not need to create the platform; a simple CD into the adapt-it-mobile directory followed by a call to `cordova build` will rebuild the app.
 
