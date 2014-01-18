@@ -16,7 +16,7 @@ To compile the code locally, you will need to create the platform you want to te
     $ mkdir platforms
     $ mkdir plugins
   ```
-3. In the command line window, type `cordova platform add <platform>`, where <platform> is either ios, android, wp7 or wp8.
+3. In the command line window, type `cordova platform add <platform>`, where `<platform>` is either ios, android, wp7 or wp8.
 4. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
 
 ***Note***: subsequent local builds do not need to create the platform; a simple CD into the adapt-it-mobile directory followed by a call to `cordova build` will rebuild the app.
