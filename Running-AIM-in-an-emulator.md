@@ -28,6 +28,7 @@ Once you have compiled adapt-it-mobile locally (or have downloaded the app from 
   - from the command line: [Instructions](http://developer.android.com/tools/devices/managing-avds-cmdline.html)
 2. From the command line, CD into the adapt-it-mobile directory.
 3. Enter in the following command: `cordova emulate android`.
+4. (Optional) If you have several AVDs set up and you want to run in a particular one, first launch the AVD you want in the AVD Manager (select the AVD, then click the Start... button). Then open a new terminal window and do steps 2 and 3 above.
 
 ### iOS
 
