@@ -33,6 +33,6 @@ Once you have compiled adapt-it-mobile locally (or have downloaded the app from 
 ### iOS (command line)
 
 1. From the command line, CD into the adapt-it-mobile directory.
-2. If you haven't already done so, install the ios-sim module. Type the following command and press enter: `npm install -g ios-sim`. 
+2. If you haven't already done so, install the ios-sim module. Type the following command and press enter: `sudo npm install -g ios-sim`. (Also enter your password when prompted.)
 2. Enter in the following command: `cordova emulate ios`.
 
