@@ -36,3 +36,16 @@ Once you have compiled adapt-it-mobile locally (or have downloaded the app from 
 2. If you haven't already done so, install the ios-sim module. Type the following command and press enter: `sudo npm install -g ios-sim`. (Also enter your password when prompted.)
 2. Enter in the following command: `cordova emulate ios`.
 
+### iOS (XCode)
+
+1. In the Finder, navigate to the platforms/ios directory and open up the file  “adapt-it-mobile.xcodeproj”.
+2. In the Xcode toolbar, note the scheme “Adapt It” is selected, and there are several simulator options:
+  - iPhone Retina (3.5 inch)
+  - iPhone Retina (4 inch)
+  - iPhone Retina (4 inch / 64 bit)
+  - iPad
+  - iPad Retina
+  - iPad Retina (64-bit)   
+Select one of these simulators from the list.
+3. Click the Play button in the toolbar (the right-pointing triangle) to compile and run the Adapt It Mobile application in the simulator.
+
