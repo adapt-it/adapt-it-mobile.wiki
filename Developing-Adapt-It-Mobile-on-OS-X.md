@@ -15,6 +15,8 @@ Basic steps to getting started with Adapt It Mobile development on OS X. Note th
 
 6. On the github web page for adapt-it-mobile, click on the Clone in Desktop button. Your browser should ask if you want to launch the GitHub app. Let it do so. Follow the prompts in the GitHub app to select a directory to store the copy of adapt-it-mobile. 
 
+7. [Optional] Install the iOS simulator, if you want to launch the simulator from the command line (**Note**: you can also run the iOS simulator from Xcode, so this is an optional step). From the command line, type in the following: `npm install -g ios-sim`.
+
 7. [Optional] Download and install Inkscape from http://inkscape.org/
 
 8. [Optional] Schedule a launchd job to regularly update the npm packages (cordova, i18next and i18next-conv). 
