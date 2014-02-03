@@ -46,6 +46,10 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
     `sudo update-java-alternatives -s java-7-oracle`
 
+[whm Note:] An alternative to using Oracle's Java is to just use the Ubuntu (Linux Mint 13) distribution of the openjdk-6-jdk and ant. The above 5 steps reduce to just a single step:
+
+   `sudo apt-get install default-jdk ant`
+
 7.  Back in the Terminal window, download and install the Android SDK. Note that the last command in this section (android update sdk) installs EVERYTHING, with all that implies – lots of disk space and lots of time. You have been warned.
 
     `wget http://dl.google.com/android/android-sdk_r22.2.1-linux.tgz`
