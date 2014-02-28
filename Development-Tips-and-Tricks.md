@@ -13,3 +13,5 @@ The PhoneGap Build service currently produces output for iOS, Android and Window
 5. Open up a Terminal or command line window and CD into the directory where the .apk was downloaded in step 1.
 
 6. Type the following in the command line: `adb install adapt_it_mobile-debug.apk`. The app should install into the opened Android Virtual Device. At this point, you can click adapt-it-mobile and test out the app.
+
+Note: to test screen rotation, use Ctrl+f11 and Ctrl+f12 (see the full list of keyboard commands here: [http://developer.android.com/tools/help/emulator.html#KeyMapping](http://developer.android.com/tools/help/emulator.html#KeyMapping) ).
