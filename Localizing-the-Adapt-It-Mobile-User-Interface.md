@@ -13,11 +13,9 @@ Localized strings are found in the www/locales folder, under the ISO 639 code fo
 
     // Add new strings BEFORE this line!
 
-2. Add a new line before the comment, and type in the name of the string key and value like this:
+2. Add a new line before the comment, and type in the name of the string key and value like this (make sure your key is unique so that it can be found by i18next when it does the lookup):
 
    "myNewKey": "My cool new localized string value.",
-
-Make sure your key is unique so that it can be found by i18next when it does the lookup.
 
 3. Copy this new line to the clipboard.
 4. Open *each* of the translation.json files -- there should be one in each locale folder -- and paste the line in just before the comment line. *This is probably the most important step, to make sure each locale stays in sync.*
