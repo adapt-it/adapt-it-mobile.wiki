@@ -22,7 +22,12 @@ Make sure your key is unique so that it can be found by i18next when it does the
 3. Copy this new line to the clipboard.
 4. Open *each* of the translation.json files -- there should be one in each locale folder -- and paste the line in just before the comment line. *This is probably the most important step, to make sure each locale stays in sync.*
 
-*tip*: to verify
+*tip*: to verify the json syntax, do the following:
+
+1. Copy the ENTIRE translation.json file text to the clipboard.
+2. Open up a browser window and navigate to [http://jsonlint.com/](http://jsonlint.com/).
+3. Paste the translation.json text into the text area.
+4. Click the Validate button.
 
 ## To Use a localized string
 Because we are using Handlebars.js for templated html, there are a couple places where localized strings show up in the code.
