@@ -29,6 +29,7 @@ Because we are using Handlebars.js for templated html, there are a couple places
 
 ### Localized strings in handlebars templates
 To add a localized string to one of the handlebars template files (under www/tpl), add it in the following form:
+
     {{ t 'view.myNewKey'}}
 
 There is a handlebars helper function in router.js called 't' that will do the localization for you as the handlebars file is being "compiled" to html.
