@@ -9,11 +9,11 @@ Localized strings are found in the www/locales folder, under the ISO 639 code fo
 
 ## To Add a string
 
-1. Open up the www/locales/dev/translation.json file and search for the comment:
+1. Open up the www/locales/dev/translation.json file and search for the line:
 
-    // Add new strings BEFORE this line!
+    "_comment" : "****Add new strings BEFORE this line!****"
 
-2. Add a new line before the comment, and type in the name of the string key and value like this (make sure your key is unique so that it can be found by i18next when it does the lookup):
+2. Add a new line before the line, and type in the name of the string key and value like this (make sure your key is unique so that it can be found by i18next when it does the lookup):
 
    "myNewKey": "My cool new localized string value.",
 
