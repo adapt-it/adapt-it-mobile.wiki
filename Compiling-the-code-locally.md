@@ -6,6 +6,7 @@ Having said that, there are some conditions where you would want to compile and 
 
 - To verify that a code change works properly on a given device
 - To test the screen resolutions or on-screen keyboard interactions of a device
+- To test a feature of a device 
 
 ###Compiling the code locally
 To compile the code locally, you will need to create the platform you want to test on. Perform the following steps to create the platform and compile the code locally:
@@ -14,10 +15,19 @@ To compile the code locally, you will need to create the platform you want to te
 2. In the command line window, create two subdirectories of adapt-it-mobile with the names "platforms" and "plugins":
   ``` 
     $ mkdir platforms
+
     $ mkdir plugins
   ```
 3. In the command line window, type `cordova platform add <platform>`, where `<platform>` is either ios, android, wp7 or wp8.
-4. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
+4. In the command line window, add the plugins we use for adapt-it-mobile:
+  ``` 
+    $ cordova plugin add org.apache.cordova.file@latest
+
+    $ cordova plugin add org.apache.cordova.file-transfer@latest
+
+    $ cordova plugin add org.apache.cordova.globalization@latest
+  ``` 
+5. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
 
 ***Note***: subsequent local builds do not need to create the platform; a simple CD into the adapt-it-mobile directory followed by a call to `cordova build` will rebuild the app.
 
