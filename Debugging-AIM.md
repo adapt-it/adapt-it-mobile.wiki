@@ -14,4 +14,9 @@
 2. Right-mouse click on the content and select Inspect Element. Unlike Firefox or Chrome, Safari's inspector is a separate window that's similar to Xcode in its layout. Files are on the left column, selected file in the middle, inspector on the right. Click on the Debugger in the toolbar to set breakpoints, etc.
 
 ## Emulator-based debugging
-TBD. I personally haven't needed to get this far yet, but as the code progresses I'm sure it'll become more relevant.
+### Android
+I've just done some cursory debugging to track down a pesky path error so far. Console log messages are viewable through Android's logcat utility, but need to be filtered out by the application using it. Here's the command to view all the console.log commands that cordova apps produce (debug or higher):
+
+`adb logcat CordovaLog:D *:S`
+
+This is as far as I've needed to go; if I need to debug down in iOS I'll add that info here.
