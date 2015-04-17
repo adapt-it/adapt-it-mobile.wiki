@@ -19,4 +19,10 @@ I've just done some cursory debugging to track down a pesky path error so far. C
 
 `adb logcat CordovaLog:D *:S`
 
+### iOS
+The steps here are similar to running in the browser. Once you type either `cordova emulate ios` or run AIM through XCode, you'll be using Safari's inspector:
+
+1. If you haven't already, open up Safari > Preferences > Advanced and check "Show Develop menu in menu bar". Close out the preferences and start the iOS emulator (either from Xcode or the command line).
+2. Once AIM launches in the iOS emulator, go back to Safari and select Develop > iOS Simulator > index.html. You should see Safari's inspector window display.
+
 This is as far as I've needed to go; if I need to debug down in iOS I'll add that info here.
