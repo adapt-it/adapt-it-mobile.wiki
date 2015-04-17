@@ -25,4 +25,24 @@ The steps here are similar to running in the browser. Once you type either `cord
 1. If you haven't already, open up Safari > Preferences > Advanced and check "Show Develop menu in menu bar". Close out the preferences and start the iOS emulator (either from Xcode or the command line).
 2. Once AIM launches in the iOS emulator, go back to Safari and select Develop > iOS Simulator > index.html. You should see Safari's inspector window display.
 
+## Using the PhoneGap Developer Application
+The folks at PhoneGap have created a developer app that serves your application. This kind of works, except that some of the plugins don't work the same way they do on the device. Caveat tester I suppose.
+
+1. Head over to http://app.phonegap.com/ and follow the instructions to install the application on your computer.
+2. Launch the PhoneGap Developer application and drag AIM's source folder (e.g., `~/dev/adapt-it-mobile`) to the PhoneGap Developer application window.
+3. At the bottom of the PhoneGap Developer app, make a note of the IP address it's serving AIM on.
+4. On your Android or iOS device, install the PhoneGap app from either the Google Play store or the iTunes store.
+5. Launch the PhoneGap app on your Android or iOS device. The little robot guy should prompt you for an IP address to connect to. Enter the IP address from step 3 and click Connect.
+
+Again, not everything work exactly like it does on the device. But this is a quick way to see changes you're making in the app.
+
+## Debugging on a device
+### Android
+the `logcat` command also works for devices running in developer mode that are connected via USB to your computer. Under your Android Settings > System > Developer options, select USB debugging. Note that on newer devices, the Developer options menu is hidden by default. To display it, you'll need to go to Setings > About tablet (or phone) and click on Build number 7 times. Seriously. 
+Once you've done this, you can connect a USB cable, start AIM, and run the command:
+
+`adb logcat CordovaLog:D *:S`
+
+That should start displaying log messages as they come from the device.
+
 This is as far as I've needed to go; if I need to debug down in iOS I'll add that info here.
