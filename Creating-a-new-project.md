@@ -26,13 +26,13 @@ To create a new project, complete the following steps:
 
 Some languages need a specific font in order to display properly on the screen. Adapt It Mobile uses [Source Sans Pro](https://store1.adobe.com/cfusion/store/html/index.cfm?event=displayFontPackage&code=1959) by default for the source, target and navigation font. This font covers Cyrillic, Cyrillic Extended, Greek, Latin Extended, Polytonic, and Vietnamese languages. If you know that your source or target font will not display correctly -- or if you would like to change the font size or color, perform the following steps:
 
-    a. Click on the Source Font, Target Font, or Navigation Font lines in the list. This brings up the Font Selection window.
-    b. Click on the Font drop-down list and select the appropriate font from the list. Note that these are the fonts that are installed on your mobile device -- if you don't see the font you need in the list, close Adapt It Mobile and verify that the font is indeed installed on your device.
-    c. Drag the Size slider to the desired size of text.
-    d. Click on the Color drop-down and select the desired text color from the palette.
-    e. Click on the OK button to accept the changes, or the Cancel button to go back to the original font.
+- Click on the Source Font, Target Font, or Navigation Font lines in the list. This brings up the Font Selection window.
+- Click on the Font drop-down list and select the appropriate font from the list. Note that these are the fonts that are installed on your mobile device -- if you don't see the font you need in the list, close Adapt It Mobile and verify that the font is indeed installed on your device.
+- Drag the Size slider to the desired size of text.
+- Click on the Color drop-down and select the desired text color from the palette.
+- Click on the OK button to accept the changes, or the Cancel button to go back to the original font.
 
-- When finished on the Font step, click Next to continue.
+When finished on the Font step, click Next to continue.
 
 ### Step 4: Punctuation
 
