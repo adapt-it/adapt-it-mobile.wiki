@@ -6,7 +6,7 @@ To create a new project, complete the following steps:
 
 2. On the Welcome screen, click the Continue button.
 
-3. On the Get Started screen, click the Create Project icon. This will start the Create Project wizard, which will guide you through the following steps
+3. On the Get Started screen, click the Create Project icon. This will start the Create Project wizard, which will guide you through the following steps:
 
 ### Step 1: Source Language 
 
