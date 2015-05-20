@@ -4,7 +4,7 @@ Welcome to the adapt-it-mobile wiki!
 
 These links are for those who are using Adapt It Mobile for translation.
 
-* Before you install (TBD)
+* [Before you install](https://github.com/adapt-it/adapt-it-mobile/wiki/Before-you-install-Adapt-It-Mobile)
 * Installing Adapt It Mobile (TBD)
 * [Creating a new project](https://github.com/adapt-it/adapt-it-mobile/wiki/Creating-a-new-project)
 * Copying a project (TBD)
