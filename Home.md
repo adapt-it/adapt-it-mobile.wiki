@@ -1,6 +1,6 @@
 Welcome to the adapt-it-mobile wiki! 
 
-### Using Adapt It Mobile
+## Using Adapt It Mobile
 
 These links are for those who are using Adapt It Mobile for translation.
 
@@ -14,7 +14,7 @@ These links are for those who are using Adapt It Mobile for translation.
 
 ***
 
-### Developers
+## Developers
 These links are for those who would like to help build Adapt It Mobile.
 
 * [Localizing the Adapt It Mobile User Interface](https://github.com/eb1/adapt-it-mobile/wiki/Localizing-the-Adapt-It-Mobile-User-Interface)
