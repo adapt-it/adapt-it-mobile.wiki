@@ -1,0 +1,21 @@
+### Make sure your mobile device meets the following system requirements:
+
+- Apple iPad, iPod or iPhone running iOS 8.x or later
+- Android device running Android 4.0.x or later
+
+### Copy any documents you will be adapting to your device.
+
+Adapt It Mobile can read text (.txt) files, as well as files from Paratext, Bibledit (.usfm, .usx, .sfm) and Adapt It desktop (.xml). If you have a use case for some other format that you would like us to support, please use the issue tracker to create a [New issue](https://github.com/adapt-it/adapt-it-mobile/issues/new), and we will consider it for a future release.
+
+To copy files to your device, you can use one of the following methods:
+
+- On Android devices, you can copy files from your desktop computer to Google Drive, and then download them using the Google Drive app for Android.
+- On Android devices, you can also use the [Android File Transfer](https://www.android.com/intl/en_us/filetransfer/) program to directly transfer files to your device.
+- On Apple devices, you can use the [Apple File Sharing](https://support.apple.com/en-us/HT201301) capability to directly transfer files to your device.
+
+### (optional) Copy the Adapt It desktop project file to your device.
+If you have already created an adaptation project in Adapt It desktop, you can copy the project file from your computer to your mobile device and use it in Adapt It Mobile. The project file is named `AI-ProjectConfiguration.aic` and will be located under the directory:
+
+    Adapt It Unicode Work / <project name> / AI-ProjectConfiguration.aic
+
+Use the same method described above to copy the files to your computer. Also note that only project files created using the Unicode version of Adapt It desktop can be copied over; the older Ansi / "regular" version is not supported.
