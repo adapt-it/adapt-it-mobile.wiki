@@ -1,6 +1,6 @@
 If you have created an adaptation project in Adapt It desktop, you can copy that project's settings to your mobile device and use it in Adapt It Mobile. Complete the following steps to copy a project file into Adapt It Mobile:
 
-1. Copy the project file to the mobile device. For more information on how to do this, click here (TBD).
+1. Copy the project file to the mobile device. For more information on how to do this, [click on this link](https://github.com/adapt-it/adapt-it-mobile/wiki/Before-you-install-Adapt-It-Mobile#copy-any-documents-you-will-be-adapting-to-your-device) .
 2. Open Adapt It Mobile.
 3. On the Welcome screen, click the Continue button.
 4. On the Get Started screen, click the Copy project icon.
