@@ -8,7 +8,7 @@ These links are for those who are using Adapt It Mobile for translation.
 * [Installing Adapt It Mobile](https://github.com/adapt-it/adapt-it-mobile/wiki/Installing-Adapt-It-Mobile)
 * [Creating a new project](https://github.com/adapt-it/adapt-it-mobile/wiki/Creating-a-new-project)
 * [Copying a project](https://github.com/adapt-it/adapt-it-mobile/wiki/Copying-a-project)
-* Importing documents (TBD)
+* [Importing documents](https://github.com/adapt-it/adapt-it-mobile/wiki/Importing-documents)
 * Searching for a passage to adapt (TBD)
 * Adapting from where you left off (TBD)
 
