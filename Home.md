@@ -10,7 +10,7 @@ These links are for those who are using Adapt It Mobile for translation.
 * [Copying a project](https://github.com/adapt-it/adapt-it-mobile/wiki/Copying-a-project)
 * [Importing documents](https://github.com/adapt-it/adapt-it-mobile/wiki/Importing-documents)
 * [Searching for a document or chapter to adapt](https://github.com/adapt-it/adapt-it-mobile/wiki/Searching-for-a-document---chapter)
-* Adapting from where you left off (TBD)
+* [Adapting from where you left off](https://github.com/adapt-it/adapt-it-mobile/wiki/Adapting-from-where-you-left-off)
 
 ***
 
