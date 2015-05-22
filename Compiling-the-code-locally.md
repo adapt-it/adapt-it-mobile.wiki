@@ -21,13 +21,15 @@ To compile the code locally, you will need to create the platform you want to te
 3. In the command line window, type `cordova platform add <platform>`, where `<platform>` is either ios, android, wp7, wp8, or browser. Note that the development environments for these platforms need to be configured before adding these platforms. For more information, see the "Developing Adapt It Mobile on ..." topics in this wiki. Also note that the browser platform does not need extra configuration, but will not be able to use any functionality provided by the plugins (file uploads / downloads, fonts, etc.).
 4. In the command line window, add the plugins we use for adapt-it-mobile:
   ``` 
-    $ cordova plugin add org.apache.cordova.file@latest
+    $ cordova plugin add cordova-plugin-file
 
-    $ cordova plugin add org.apache.cordova.file-transfer@latest
+    $ cordova plugin add cordova-plugin-file-transfer
 
-    $ cordova plugin add org.apache.cordova.globalization@latest
+    $ cordova plugin add cordova-plugin-globalization
 
-    $ cordova plugin add https://github.com/adapt-it/cordova-fonts.git
+    $ cordova plugin add cordova-plugin-dialogs
+
+    $ cordova plugin add cordova-plugin-fonts
   ``` 
 5. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
 
