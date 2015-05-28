@@ -12,26 +12,31 @@ Having said that, there are some conditions where you would want to compile and 
 To compile the code locally, you will need to create the platform you want to test on. Perform the following steps to create the platform and compile the code locally:
 
 1. Open up a command line window and CD into the adapt-it-mobile directory.
-2. In the command line window, create two subdirectories of adapt-it-mobile with the names "platforms" and "plugins":
+2. In the command line window, type `cordova platform add <platform>`, where `<platform>` is either ios, android, wp7, wp8, or browser. Note that the development environments for these platforms need to be configured before adding these platforms. For example:
   ``` 
-    $ mkdir platforms
+    $ cordova platform add ios
 
-    $ mkdir plugins
-  ```
-3. In the command line window, type `cordova platform add <platform>`, where `<platform>` is either ios, android, wp7, wp8, or browser. Note that the development environments for these platforms need to be configured before adding these platforms. For more information, see the "Developing Adapt It Mobile on ..." topics in this wiki. Also note that the browser platform does not need extra configuration, but will not be able to use any functionality provided by the plugins (file uploads / downloads, fonts, etc.).
-4. In the command line window, add the plugins we use for adapt-it-mobile:
+    $ cordova platform add android
   ``` 
+    For more information, see the "Developing Adapt It Mobile on ..." topics in this wiki. Also note that the browser platform does not need extra configuration, but will not be able to use any functionality provided by the plugins (file uploads / downloads, fonts, etc.).
+3. In the command line window, add the plugins we use for adapt-it-mobile:
+  ``` 
+    $ cordova plugin add cordova-plugin-crosswalk-webview
+
+    $ cordova plugin add cordova-plugin-dialogs
+
     $ cordova plugin add cordova-plugin-file
 
     $ cordova plugin add cordova-plugin-file-transfer
 
-    $ cordova plugin add cordova-plugin-globalization
-
-    $ cordova plugin add cordova-plugin-dialogs
-
     $ cordova plugin add cordova-plugin-fonts
-  ``` 
-5. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
 
-***Note***: subsequent local builds do not need to create the platform; a simple CD into the adapt-it-mobile directory followed by a call to `cordova build` will rebuild the app.
+    $ cordova plugin add cordova-plugin-globalization
+  ``` 
+4. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
+
+***Notes***
+
+- Subsequent local builds do not need to create the platform; a simple CD into the adapt-it-mobile directory followed by a call to `cordova build` will rebuild the app.
+- Local builds can get out of sync if the plugins and platform tools get updated at different times. If this happens, you might get a compilation error on code that was working earlier. To fix the issue, you will need to call `cordova platform rm <platform>` on ALL the platforms, `cordova plugin rm <plugin>` on ALL the plugins -- and then reinstall the platforms and plugins using the steps above.
 
