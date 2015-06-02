@@ -33,7 +33,7 @@ To compile the code locally, you will need to create the platform you want to te
 
     $ cordova plugin add cordova-plugin-globalization
 
-    $ cordova plugin add io.litehelpers.cordova.sqlite
+    $ cordova plugin add cordova-sqlite-storage
   ``` 
 4. In the command line window, type `cordova build`. Without specifying a platform, the `cordova build` command will build all the local platforms created on your system.
 
