@@ -5,7 +5,7 @@ Basic steps to getting started with Adapt It Mobile development on OS X. Note th
 
     `sudo npm install -gf cordova i18next i18next-conv`
 
-    `sudo npm update`
+    `sudo npm update -g`
 
 3. Download and install GitHub for Mac from: https://github.com.
 
