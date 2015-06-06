@@ -22,7 +22,7 @@ Following are the basic steps to setting up your machine to develop Adapt It Mob
 
     `sudo npm install -gf cordova i18next i18next-conv`
 
-    `sudo npm update`
+    `sudo npm update -g`
 
     `mkdir -p ~/dev`
 
