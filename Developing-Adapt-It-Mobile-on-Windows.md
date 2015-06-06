@@ -6,7 +6,7 @@ Some basic steps for getting set up to develop Adapt It Mobile on a Windows mach
 
     `npm install -gf cordova i18next i18next-conv`
 
-    `npm update`
+    `npm update -g`
 
 3. Download and install GitHub for Windows from: https://github.com.
 
@@ -44,6 +44,6 @@ Some basic steps for getting set up to develop Adapt It Mobile on a Windows mach
 
     h. In the Add Arguments field, type the following:
 
-    `/C “npm update”`
+    `/C “npm update -g”`
 
     i. Click the Next button, and then the Finish button to close out the wizard.
