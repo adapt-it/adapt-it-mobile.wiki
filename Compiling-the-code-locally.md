@@ -11,6 +11,7 @@ Having said that, there are some conditions where you would want to compile and 
 ###Compiling the code locally
 To compile the code locally, you will need to create the platform you want to test on. Perform the following steps to create the platform and compile the code locally:
 
+1. Using the Finder / File Browser / Windows Explorer, copy the ENTIRE directory structure `adapt-it-mobile/www/res` to `adapt-it-mobile/res`. This will make sure the icons and splash screens get copied down to the appropriate platforms. Note that there is a .gitignore clause to ignore this directory -- **it is ONLY for local compiling.**
 1. Open up a command line window and CD into the adapt-it-mobile directory.
 2. In the command line window, type `cordova platform add <platform>`, where `<platform>` is either ios, android, wp7, wp8, or browser. Note that the development environments for these platforms need to be configured before adding these platforms. For example:
   ``` 
