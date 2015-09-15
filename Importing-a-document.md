@@ -2,7 +2,7 @@ Complete the following steps to import documents into Adapt It Mobile.
 
 1. [Copy the files to your mobile device](https://github.com/adapt-it/adapt-it-mobile/wiki/Before-you-install-Adapt-It-Mobile#copy-any-documents-you-will-be-adapting-to-your-device), if you haven't already done so.
 2. Open Adapt It Mobile on your device. If you haven't already, [Create](https://github.com/adapt-it/adapt-it-mobile/wiki/Creating-a-new-project) or [copy](https://github.com/adapt-it/adapt-it-mobile/wiki/Copying-a-project) a project to manage the translation work you'll be doing.
-3. From the main screen, click on the Project icon. You'll see a list of available tasks for your translation project. The second item should be "Import":
+3. On the main screen, you should see a list of available tasks for your translation project. The second item should be "Import":
 
     ![Import Documents](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/import.png)
 4. Click the Import Documents button to display the import document screen. Here Adapt It Mobile will automatically scan your mobile device, displaying any documents that Adapt It Mobile can import.
