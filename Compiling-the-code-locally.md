@@ -1,12 +1,10 @@
-The adapt-it-mobile repository no longer contains the /platforms directory. There are a couple reasons for this:
-- The PhoneGap Build service takes our repository and builds each supported platform, giving us a page to share the results and download it to out phones / tablets (complete with a QR code). PG build has a 15MB limit on the repository size, so the /platforms directory cannot be included in the repository.
-- The adapt-it-mobile app can be run in a web browser without compiling the code locally. Just opening the index.html file on your machine in Safari or Firefox, most of the functionality should be similar to that on a phone or tablet. This can also be done through Brackets using the Live Preview button.
+Adapt It Mobile is currently configured to be compiled using the PhoneGap Build service. This service has a public sharing URL [here](https://build.phonegap.com/apps/713362/builds) that includes a QR code for quick scanning from a mobile device.
+ 
+Having said that, you can configure AIM to compile and test the code locally, in case you need to:
 
-Having said that, there are some conditions where you would want to compile and test the code locally:
-
-- To verify that a code change works properly on a given device
-- To test the screen resolutions or on-screen keyboard interactions of a device
-- To test a feature of a device 
+- Verify that a code change works properly on a given device
+- Test the screen resolutions or on-screen keyboard interactions of a device
+- Test a feature of a device 
 
 ###Compiling the code locally
 To compile the code locally, you will need to create the platform you want to test on. Perform the following steps to create the platform and compile the code locally:
@@ -24,6 +22,8 @@ To compile the code locally, you will need to create the platform you want to te
 3. In the command line window, add the plugins we use for adapt-it-mobile:
   ``` 
     $ cordova plugin add cordova-plugin-crosswalk-webview
+
+    $ cordova plugin add cordova-plugin-device
 
     $ cordova plugin add cordova-plugin-dialogs
 
