@@ -12,7 +12,7 @@
 ### Android
 I've just done some cursory debugging to track down a pesky path error so far. Console log messages are viewable through Android's logcat utility, but need to be filtered out by the application using it. Here's the command to view all the console.log commands that cordova apps produce (debug or higher):
 
-`adb logcat CordovaLog:D *:S`
+`adb logcat chromium:D *:S`
 
 ### iOS
 The steps here are similar to running in the browser. Once you type either `cordova emulate ios` or run AIM through XCode, you'll be using Safari's inspector:
@@ -36,8 +36,8 @@ Again, not everything work exactly like it does on the device. But this is a qui
 the `logcat` command also works for devices running in developer mode that are connected via USB to your computer. Under your Android Settings > System > Developer options, select USB debugging. Note that on newer devices, the Developer options menu is hidden by default. To display it, you'll need to go to Setings > About tablet (or phone) and click on Build number 7 times. Seriously. 
 Once you've done this, you can connect a USB cable and start AIM. There are a couple commands that I've found:
 
-1. `adb logcat CordovaLog:D *:S`
-This is supposed to show you the console log message for cordova. I haven't been able to get this working recently (as of September 2015).
+1. `adb logcat chromium:D *:S`
+This is the newer filter string, running off the chromium process console log messages.
 
 2. `adb shell logcat > log.txt`
 This pipes the console log messages to the file log.txt in the current directory. This does seem to work, but gives you a lot of extra log messages besides those coming from AIM.
