@@ -4,5 +4,8 @@ If you have created an adaptation project in Adapt It desktop, you can copy that
 2. Open Adapt It Mobile.
 3. On the Welcome screen, click the Continue button.
 4. On the Get Started screen, click the Copy project icon: ![Copy Project](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/project-copy.png)
-5. Select the project file from the list that appears. If no files are listed and a warning displays instead, verify that you have successfully copied the project file to the mobile device.
+5. Select the project file from the list that appears:
+![Project File](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/AIproject.png)
+
+If no files are listed and a warning displays instead, verify that you have successfully copied the project file to the mobile device.
 6. Click the OK button to return to the main window.
