@@ -1,5 +1,7 @@
 The translations you create in Adapt It Mobile are organized into **_Projects_**. Projects contain some basic information about the languages you are working in. Projects also keep track of the documents you are adapting.
 
+**NOTE**: if you have [copied a project file to your device](https://github.com/adapt-it/adapt-it-mobile/wiki/Before-you-install-Adapt-It-Mobile#optional-copy-the-adapt-it-desktop-project-file-to-your-device) from an existing Adapt It desktop installation, please refer to the instructions for [copying a project](https://github.com/adapt-it/adapt-it-mobile/wiki/Copying-a-project).
+
 To create a new project, complete the following steps:
 
 1. Open Adapt It Mobile on your device.
