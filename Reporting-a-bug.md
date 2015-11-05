@@ -3,8 +3,9 @@ If you have come across a problem in the Adapt It Mobile software, you can write
 We will try to respond to new issues in a timely manner. To help us find and address the problem quickly, you can copy this template into the main area of the issue and fill out the details for us:
 
 ```
-Version:
-Platform: [iOS][Android][Windows]
+Adapt It Mobile Version:
+Operating System: [iOS][Android][Windows]
+OS Version: [e.g., Android 4.3] 
 Severity: [1-highest -- 5-lowest]
 Description: [What went wrong? What did you expect to happen? What actually happened?]
 Steps to Reproduce:
