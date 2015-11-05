@@ -1,13 +1,22 @@
-We currently are using i18next.js, an open source javascript library, to localize the Adapt It Mobile UI. Current localizations include:
+We currently are using i18next.js, an open source javascript library, to localize the Adapt It Mobile UI. We have localizations for:
 
 - English (en / default)
 - French (fr)
 - Spanish (es)
 - Tok Pisin (tpi / Papua New Guinea)
 
+## Reporting a problem
+
+If you come across an untranslated or mistranslated string in the user interface, you can use the [issue tracker](https://github.com/adapt-it/adapt-it-mobile/issues) to report the issue to us. Please provide the following information, and we can correct the problem:
+
+- What the UI string currently says
+- What it should say
+
+# Localizing the Adapt It Mobile user interface
+
 Localized strings are found in the www/locales folder, under the ISO 639 code for the locale.
 
-## To Add a string
+## To add a string
 
 1. Open up the www/locales/dev/translation.json file and search for the line:
 
