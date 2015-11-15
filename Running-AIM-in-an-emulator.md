@@ -17,6 +17,7 @@ Brackets has a "Live Preview" feature that will let you work in html / js / css 
 
 - Live Preview did not work for me out of the box on a Linux port. I needed to install Chromium, and then Live Preview worked for me.
 - If you see a blank grey screen... yes, you guessed it, Brackets uses Chrome / Chromium for live preview. You can try the flag listed in the [troubleshooting topic](https://github.com/adapt-it/adapt-it-mobile/wiki/Troubleshooting-Development-Work#blank--grey-startup-page-in-chrome); if that doesn't work, Live Preview might not be an option.
+- (whm added14Nov2015) A work-around for a blank grey screen in Chrome / Chromium is to open a terminal and type: killall chrome  and then try the Live Preview option from within Brackets. This worked for me on Linux.
 
 ## Running in an Emulator
 Once you have compiled adapt-it-mobile locally (or have downloaded the app from the PhoneGap Build service), you can run the code in an emulator.
