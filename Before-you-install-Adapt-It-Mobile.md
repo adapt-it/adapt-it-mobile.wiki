@@ -10,8 +10,9 @@ Adapt It Mobile can read text (.txt) files, as well as files from Paratext, Bibl
 To copy files to your device, you can use one of the following methods:
 
 - On Android devices, you can copy files from your desktop computer to Google Drive, and then download them using the Google Drive app for Android.
-- On Android devices, you can also use the [Android File Transfer](https://www.android.com/intl/en_us/filetransfer/) program to directly transfer files to your device.
+- On Android devices, you can also use the [Android File Transfer](https://www.android.com/intl/en_us/filetransfer/) program to directly transfer files to your device. **NOTE: files should be copied to the Documents or Downloads directories, or a subdirectory of these directories.**
 - On Apple devices, you can use the [Apple File Sharing](https://support.apple.com/en-us/HT201301) capability to directly transfer files to your device.
+
 
 ### (optional) Copy the Adapt It desktop project file to your device.
 If you have already created an adaptation project in Adapt It desktop, you can copy the project file from your computer to your mobile device and use it in Adapt It Mobile. The project file is named `AI-ProjectConfiguration.aic` and will be located under the directory:
