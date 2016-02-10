@@ -1,5 +1,5 @@
 # Welcome to the Adapt It Mobile wiki!
-This wiki is divided into several sections. 
+This wiki is divided into several sections; click on one of the links below for more information. 
 
 | About Adapt It Mobile      | Using Adapt It Mobile           | Contributing                  |
 |----------------------------|---------------------------------|-------------------------------|
