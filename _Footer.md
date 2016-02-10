@@ -1,0 +1,2 @@
+[[Home]] *|* [[Using Adapt It Mobile|Using-Adapt-It-Mobile]] *|*
+[[Contributing|Contributing-to-Adapt-It-Mobile]] *|* Copyright &copy; 2014-2016 Adapt It
