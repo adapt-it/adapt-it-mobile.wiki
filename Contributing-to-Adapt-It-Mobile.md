@@ -1,15 +1,16 @@
-If you're a coder, tester, interface designer, or would like to localize Adapt It Mobile to your language, you've come to the right place! Be sure to read [our philosophy](#our-philosophy) and [license](#license) statements. Let's help you get set up:
+If you're a coder, tester, interface designer, or would like to localize Adapt It Mobile to your language, you've come to the right place! (Be sure to read [our philosophy](#our-philosophy) and [license](#license) statements.) Let's help you get set up:
 
-### Localizing Adapt It Mobile
+### Localizing the User Interface
 * [Localizing the Adapt It Mobile User Interface](https://github.com/eb1/adapt-it-mobile/wiki/Localizing-the-Adapt-It-Mobile-User-Interface)
 
-### Interface Designers
+### Graphic Designers
 * [Creating Graphics for Adapt It Mobile](https://github.com/eb1/adapt-it-mobile/wiki/Creating-Graphics-for-Adapt-It-Mobile)
 
 ### Testers
 * [Reporting a problem / bug](https://github.com/adapt-it/adapt-it-mobile/wiki/Reporting-a-bug)
 
 ### Developers, Developers, Developers, Developers
+Adapt It Mobile is built using the cross-platform mobile framework [Apache Cordova](https://cordova.apache.org/). We are currently developing versions for Android, iOS and Windows Phone 8.
 * [Developing Adapt It Mobile on Linux](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Linux)
 * [Developing Adapt It Mobile on OS X](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-OS-X)
 * [Developing Adapt It Mobile on Windows](https://github.com/eb1/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Windows)
