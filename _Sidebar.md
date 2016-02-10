@@ -1,0 +1,14 @@
+**[Home](Home)** > **[Contributing](Contributing-to-Adapt-It-Mobile)**
+
+- [Localizing the Adapt It Mobile User Interface](Localizing-the-Adapt-It-Mobile-User-Interface)
+- [Creating Graphics for Adapt It Mobile](Creating-Graphics-for-Adapt-It-Mobile)
+- [Reporting a problem / bug](Reporting-a-bug)
+- [Developing Adapt It Mobile on Linux](Developing-Adapt-It-Mobile-on-Linux)
+- [Developing Adapt It Mobile on OS X](Developing-Adapt-It-Mobile-on-OS-X)
+- [Developing Adapt It Mobile on Windows](Developing-Adapt-It-Mobile-on-Windows)
+- [Getting Started with the code](Getting-started-with-the-AIM-code)
+- [Compiling locally](Compiling-the-code-locally)
+- [Running in an emulator](Running-AIM-in-an-emulator)
+- [Debugging](Debugging-AIM)
+- [Tips and Tricks] (Development-Tips-and-Tricks)
+- [Troubleshooting](Troubleshooting-Development-Work)
