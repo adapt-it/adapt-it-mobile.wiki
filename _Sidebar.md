@@ -1,4 +1,18 @@
-**[Home](Home)** > **[Contributing](Contributing-to-Adapt-It-Mobile)**
+**[Home](Home)** 
+
+**[About](Adapt-It-Mobile-Overview)**
+
+**[Using Adapt It Mobile](Using-Adapt-It-Mobile)**
+- [Before you install](Before-you-install-Adapt-It-Mobile)
+- [Installing Adapt It Mobile](Installing-Adapt-It-Mobile)
+- [Creating a new project](Creating-a-new-project)
+- [Copying a project](Copying-a-project)
+- [Importing a document](Importing-a-document)
+- [Searching for a document or chapter to adapt](Searching-for-a-document---chapter)
+- [Adapting from where you left off](Adapting-from-where-you-left-off)
+- [Reporting a problem / bug](Reporting-a-bug)
+
+**[Contributing](Contributing-to-Adapt-It-Mobile)**
 
 - [Localizing the Adapt It Mobile User Interface](Localizing-the-Adapt-It-Mobile-User-Interface)
 - [Creating Graphics for Adapt It Mobile](Creating-Graphics-for-Adapt-It-Mobile)
