@@ -14,11 +14,18 @@ If you come across an untranslated or mistranslated string in the user interface
 
 # Localizing the Adapt It Mobile user interface
 
-Localized strings are found in the www/locales folder, under the ISO 639 code for the locale.
+## To add a language
+**Note:** If you are not comfortable making modifications to the code, but would still like to add your language, just let us know. We can perform the following steps for you, and you would only need to provide the localized strings. Thanks!
+
+1. Create a new subfolder under www/locales with the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the language (use the [ISO 639-3 code](https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes) if there is no 2-character ISO 639-1 code defined).
+2. Copy the two files `local.strings` and `translation.json` from the www/locales/dev directory into the newly-created directory.
+3. Add your language code and name as an option to the file www/tpl/UILanguage.html. This will ensure that users will be able to switch to your language even if their mobile device doesn't directly support it (like Tok Pisin).
+4. Localize the strings found in the `translation.json` file copy in your new directory.
 
 ## To add a string
+Localized strings are found in the www/locales folder, under the ISO 639 code for the locale.
 
-1. Open up the www/locales/dev/translation.json file and search for the line:
+1. Open up the www/locales/[your language code]/translation.json file and search for the line:
 
     "_comment" : "****Add new strings BEFORE this line!****"
 
