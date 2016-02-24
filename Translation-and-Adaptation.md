@@ -22,6 +22,6 @@ Involved in the translation process is making sure that the original language me
 ### When does Adaptation make sense?
 Successful adaptation projects make the most sense when the following conditions exist:
 
-- **A good source text**. If the starting source text is not a good translation, the problems in the source will be propagated to the target language. Creating a back translation of the text can help identify problem areas in the text, but if the source text is a poor quality translation, adaptation should be avoided. 
+- **A good source text in a related language**. If the starting source text is not a good translation, the problems in the source will be propagated to the target language. Creating a back translation of the text can help identify problem areas in the text, but if the source text is a poor quality translation, adaptation should be avoided. 
 - **A similar translation policy**. The source text must have a similar translation policy as that in the target language translation project. As an example, if the source text has translated the original text in a [dynamic equivalent](https://en.wikipedia.org/wiki/Dynamic_and_formal_equivalence) manner, but the target text desires the text to be a more formal equivalent translation, adaptation should be avoided.
 - **Consultant support**. Translation projects in general fare better if there is a translation consultant to help verify the accuracy of the translation.
