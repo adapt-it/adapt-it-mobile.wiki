@@ -1,6 +1,7 @@
 **[Home](Home)** 
 
 **[About](Adapt-It-Mobile-Overview)**
+- [Translation and Adaptation](Translation-and-Adaptation)
 
 **[Using Adapt It Mobile](Using-Adapt-It-Mobile)**
 - [Before you install](Before-you-install-Adapt-It-Mobile)
