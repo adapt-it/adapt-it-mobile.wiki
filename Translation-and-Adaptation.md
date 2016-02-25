@@ -1,5 +1,3 @@
-**Adaptation** is a form of translation that takes advantage of similarities in related languages to speed the translation process. Adaptation minimizes the need for *exegesis*.
-
 ## Translation
 
 **Translation** is a general term for transforming text from one language to another. Generally two languages are involved:
@@ -7,11 +5,11 @@
 1. The *original language*
 2. The *target language*
 
-Involved in the translation process is making sure that the original language meaning is maintained in the translation. Exegesis is the process of validating that meaning.
+Involved in the translation process is making sure that the original language meaning is maintained in the translation. This process of validating the original meaning is called *exegesis*.
 
 ## Adaptation
 
-**Adaptation** is "translating a translation." In this case there are three languages involved:
+**Adaptation** is *a form of translation* that takes advantage of similarities in related languages to speed the translation process. In this case there are three languages involved:
 
 1. The *original language*
 2. The *source language*, which already contains a translation and exegesis of the original
