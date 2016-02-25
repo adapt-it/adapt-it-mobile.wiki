@@ -1,5 +1,8 @@
+Both [Adapt It](http://adapt-it.org/) and [Adapt It Mobile](https://github.com/adapt-it/adapt-it-mobile) help facilitate adaptations between related languages. Following is a feature comparison chart that helps explain the differences between the two versions.
+
 | Feature                    | ![Adapt It](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/computer.png) Adapt It Desktop | ![Adapt It Mobile](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/tablet.png) Adapt It Mobile |
 |----------------------------|---------------------------------|-------------------------------|
+| Platforms | Windows, Linux, OS X | Android, iOS, Windows Mobile |
 | Create a project | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png)|
 | Import / Copy a project | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png)|
 | Import document | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |
