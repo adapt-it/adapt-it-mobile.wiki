@@ -1,4 +1,4 @@
-If you're a coder, tester, interface designer, or would like to localize Adapt It Mobile to your language, you've come to the right place! (Be sure to read [our philosophy](#our-philosophy) and [license](#license) statements.) Let's help you get set up:
+If you're a coder, tester, interface designer, or would like to localize Adapt It Mobile to your language, you've come to the right place! (Be sure to read [our philosophy](#our-philosophy) and [license](https://github.com/adapt-it/adapt-it-mobile/blob/master/LICENSE) statements.) Let's help you get set up:
 
 ### Localizing the User Interface
 * [Localizing the Adapt It Mobile User Interface](https://github.com/eb1/adapt-it-mobile/wiki/Localizing-the-Adapt-It-Mobile-User-Interface)
