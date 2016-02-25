@@ -6,8 +6,11 @@
 | Adapt document - drafting mode | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |
 | Adapt document - reviewing mode | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | |
 | Create phrase / placeholder / retranslation | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |
-| Guesser | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | |
-| Edit Notes | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | |
-| Import documents | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |
+| USFM Filtering | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |
 | Export document | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |
+| Collaboration with Paratext / Bibledit | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | |
+| Glossing | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | |
+| Free translations | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | |
 | Use consistency checker | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |  |
+| Use Guesser | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | |
+| Edit Notes | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | (only by changing USFM filters) |
