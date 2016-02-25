@@ -1,4 +1,4 @@
-We currently are using i18next.js, an open source javascript library, to localize the Adapt It Mobile UI. We have localizations for:
+We currently have user interface localizations for:
 
 - English (en / default)
 - French (fr)
@@ -43,19 +43,27 @@ Localized strings are found in the www/locales folder, under the ISO 639 code fo
 3. Paste the translation.json text into the text area.
 4. Click the Validate button.
 
-## To Use a localized string
-Because we are using Handlebars.js for templated html, there are a couple places where localized strings show up in the code.
+----
+## Implementation details and development instructions
+We are currently using [i18next.js](http://i18next.com/), an open source javascript library, to localize the Adapt It Mobile UI. We also have some helper methods written to integrate the strings with our Handlebars.js templates. There are a couple places where localized strings show up in the code.
 
 ### Localized strings in handlebars templates
 To add a localized string to one of the handlebars template files (under www/tpl), add it in the following form:
 
     {{ t 'view.myNewKey'}}
 
-There is a handlebars helper function in router.js called 't' that will do the localization for you as the handlebars file is being "compiled" to html.
+For variable replacement, use this form: 
+
+    {{ tr this key='view.myNewKey' }} 
+
+There are a set of helper methods in the file www/js/utils/HandlebarHelpers.js that will do the localization for you as the handlebars file is being "compiled" to html.
 
 ### Localized strings in the javascript code
 There are also some places where localized strings show up in the javascript code. For these, use the i18n.t method:
 
     // assuming a var i18n = require('i18n'); is at the top of the file somewhere...
+    // simple localized string
     var localizedString = i18n.t('view.myNewKey');
+    // localized string with variable replacement
+    var localizedString = i18next.t('view.myNewKey', {var: myVariable});
 
