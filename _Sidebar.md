@@ -2,6 +2,7 @@
 
 **[About](Adapt-It-Mobile-Overview)**
 - [Translation and Adaptation](Translation-and-Adaptation)
+- [Feature Comparison](Feature-Comparison)
 
 **[Using Adapt It Mobile](Using-Adapt-It-Mobile)**
 - [Before you install](Before-you-install-Adapt-It-Mobile)
