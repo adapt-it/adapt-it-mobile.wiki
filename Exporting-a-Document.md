@@ -1,11 +1,18 @@
 1. On the main Adapt It Mobile screen, click Export Document.
 
+  ![Adapt](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/export.png)
 
   If you do not see an Export Document link, you might not have imported any documents. Follow the steps to [import a document](Importing-a-document) and [adapt a document](Adapting-from-where-you-left-off).
 
 2. Select the document you would like to export.
 
-3. Select the format you would like to export the document to, and the filename to export to. Adapt It Mobile currently supports the following file formats:
+  ![Adapt](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/export-sel-doc.png)
+
+3. Select the format you would like to export the document to, and the filename to export to. 
+
+  ![Adapt](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/export-sel-fmt.png)
+
+  Adapt It Mobile currently supports the following file formats:
 
   - [USFM](http://paratext.org/about/usfm) (.sfm)
   - Plain text (.txt) with no formatting
