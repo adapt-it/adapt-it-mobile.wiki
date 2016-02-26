@@ -1,10 +1,37 @@
-These links are for those who are using Adapt It Mobile for translation.
+Here you will find step-by-step instructions for setting up Adapt It Mobile on your device.
 
-* [Before you install](https://github.com/adapt-it/adapt-it-mobile/wiki/Before-you-install-Adapt-It-Mobile)
-* [Installing Adapt It Mobile](https://github.com/adapt-it/adapt-it-mobile/wiki/Installing-Adapt-It-Mobile)
-* [Creating a new project](https://github.com/adapt-it/adapt-it-mobile/wiki/Creating-a-new-project)
-* [Copying a project](https://github.com/adapt-it/adapt-it-mobile/wiki/Copying-a-project)
-* [Importing a document](https://github.com/adapt-it/adapt-it-mobile/wiki/Importing-a-document)
-* [Searching for a document or chapter to adapt](https://github.com/adapt-it/adapt-it-mobile/wiki/Searching-for-a-document---chapter)
-* [Adapting from where you left off](https://github.com/adapt-it/adapt-it-mobile/wiki/Adapting-from-where-you-left-off)
-* [Reporting a problem / bug](https://github.com/adapt-it/adapt-it-mobile/wiki/Reporting-a-bug)
+## Before you install
+
+**Full instructions are here: [Before you install](Before-you-install-Adapt-It-Mobile)**
+
+Make sure your mobile device meets the system requirements:
+
+- Apple iPad, iPod or iPhone running iOS 8.x or later
+- Android device running Android 4.0.x or later
+
+You should upload the documents you want to adapt to the device. You can also upload an existing Adapt It desktop project file if you want to save some time, but it's not necessary to create your translation project.
+
+## Installing Adapt It Mobile
+
+**Instructions are here: [Installing Adapt It Mobile](Installing-Adapt-It-Mobile)**. 
+
+*(Note that these instructions are temporary, and will change when Adapt It Mobile is officially released)*.
+
+## Working with Projects
+
+* [Creating a new project](Creating-a-new-project)
+* [Copying a project](Copying-a-project)
+
+## Working with Documents
+
+* [Importing a document](Importing-a-document)
+* [Exporting a document](Exporting-a-Document)
+
+## Adapting
+
+* [Searching for a document or chapter to adapt](Searching-for-a-document---chapter)
+* [Adapting from where you left off](Adapting-from-where-you-left-off)
+
+## Troubleshooting
+
+* [Reporting a problem / bug](Reporting-a-bug)
