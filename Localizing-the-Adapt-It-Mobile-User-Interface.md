@@ -21,6 +21,7 @@ If you come across an untranslated or mistranslated string in the user interface
 2. Copy the two files `local.strings` and `translation.json` from the www/locales/dev directory into the newly-created directory.
 3. Add your language code and name as an option to the file www/tpl/UILanguage.html. This will ensure that users will be able to switch to your language even if their mobile device doesn't directly support it (like Tok Pisin).
 4. Localize the strings found in the `translation.json` file copy in your new directory.
+5. Test the changes you've made by [changing the user interface language in Adapt It Mobile](Changing-the-User-Interface-Language) to your language.
 
 ## To add a string
 Localized strings are found in the www/locales folder, under the ISO 639 code for the locale.
