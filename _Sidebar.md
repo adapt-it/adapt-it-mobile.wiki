@@ -12,7 +12,9 @@
 - [Importing a document](Importing-a-document)
 - [Searching for a document or chapter to adapt](Searching-for-a-document---chapter)
 - [Adapting from where you left off](Adapting-from-where-you-left-off)
+- [Exporting a document](Exporting-a-Document)
 - [Reporting a problem / bug](Reporting-a-bug)
+- [Changing the User Interface Language](Changing-the-User-Interface-Language)
 
 **[Contributing](Contributing-to-Adapt-It-Mobile)**
 
