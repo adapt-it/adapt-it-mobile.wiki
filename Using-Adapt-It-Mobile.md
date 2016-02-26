@@ -34,4 +34,5 @@ You should upload the documents you want to adapt to the device. You can also up
 
 ## Troubleshooting
 
+* [Changing the user interface language](Changing-the-User-Interface-Language)
 * [Reporting a problem / bug](Reporting-a-bug)
