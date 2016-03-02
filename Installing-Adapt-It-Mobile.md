@@ -7,4 +7,4 @@ _Note: For the pre-release version of Adapt It Mobile, we are using the PhoneGap
 4. Once the app has downloaded, click on the file in the list. You will be asked if you want to install Adapt It Mobile. Click the Install button. 
 
 ### iOS
-TBD
+For the pre-release version of Adapt It Mobile on iOS, we are using Apple's [Test Flight App](https://itunes.apple.com/us/app/testflight/id899247664?mt=8) to facilitate testing. Send us an email at `developers at adapt-it dot org` to be added to the pre-release test group.
