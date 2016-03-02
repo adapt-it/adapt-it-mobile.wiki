@@ -15,7 +15,7 @@ To copy files to your device, you can use one of the following methods:
 
 
 ### (optional) Copy the Adapt It desktop project file to your device.
-If you have already created an adaptation project in Adapt It desktop, you can copy the project file from your computer to your mobile device and use it in Adapt It Mobile. The project file is named `AI-ProjectConfiguration.aic` and will be located under the directory:
+If you have already created an adaptation project in Adapt It desktop with the same source and target languages you will be using for your adaptation, you can copy the project file from your computer to your mobile device and use it in Adapt It Mobile. The project file is named `AI-ProjectConfiguration.aic` and will be located under the directory:
 
     Adapt It Unicode Work / <project name> / AI-ProjectConfiguration.aic
 
