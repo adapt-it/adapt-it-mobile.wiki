@@ -20,7 +20,7 @@ Part of the translation process is making sure that the original language meanin
 - Related languages can have similarities in syntax, grammar -- even in idiomatic expressions. These can have an impact on how quickly a translation can be done.
 - Since the source language and the target language are highly related, most of the exegesis is automatically maintained, speeding up the overall translation time. In the cases where the original meaning would not be maintained, the translator does need to retranslate the text into the new language so that it maintains the meaning.
 
-The goal of adaptation is to produce a sufficiently good draft which can then be improved, in other software, to a publishable standard. Adaptation is a popular approach to translation, and translation projects in that make use of adaptation software in this manner have proven successful.
+The goal of adaptation is to produce a sufficiently good draft which can then be improved, in other software, to a publishable standard. Adaptation is a popular approach to translation, and translation projects that make use of adaptation software in this manner have proven successful.
 
 ### When does Adaptation make sense?
 
