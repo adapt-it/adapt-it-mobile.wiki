@@ -21,8 +21,6 @@ To compile the code locally, you will need to create the platform you want to te
     For more information, see the "Developing Adapt It Mobile on ..." topics in this wiki. Also note that the browser platform does not need extra configuration, but will not be able to use any functionality provided by the plugins (file uploads / downloads, fonts, etc.).
 3. In the command line window, add the plugins we use for adapt-it-mobile:
   ``` 
-    $ cordova plugin add cordova-plugin-crosswalk-webview
-
     $ cordova plugin add cordova-plugin-device
 
     $ cordova plugin add cordova-plugin-dialogs
