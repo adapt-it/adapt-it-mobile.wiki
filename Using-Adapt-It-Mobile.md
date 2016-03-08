@@ -31,6 +31,9 @@ You should upload the documents you want to adapt to the device. You can also up
 
 * [Searching for a document or chapter to adapt](Searching-for-a-document---chapter)
 * [Adapting from where you left off](Adapting-from-where-you-left-off)
+* [Adapting basics](Adapting-overview)
+* [Inserting a placeholder](Insert-a-Placeholder)
+* [Inserting a retranslation](Insert-a-retranslation)
 
 ## Troubleshooting
 
