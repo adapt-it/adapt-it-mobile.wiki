@@ -1,5 +1,7 @@
 Adapt It Mobile is a **simple related language translation editor** designed specifically for mobile devices. 
 
+[![Introducing Adapt It Mobile](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/vimeo_screencap.png)](https://vimeo.com/158496996 "Introducing Adapt It Mobile")
+
 ## What does it do?
 Using a tablet or smartphone, you can use Adapt It Mobile to translate text from one language to another related language - a process called [adaptation](Translation-and-Adaptation). Previous translations are stored in a [translation memory](https://en.wikipedia.org/wiki/Translation_memory) called a _Knowledge Base_, and are suggested the next time that particular word or phrase is encountered. This can help you quickly create a draft text that can be exported for further revision and publication.
 
