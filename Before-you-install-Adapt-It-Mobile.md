@@ -10,7 +10,14 @@ Adapt It Mobile can read text (.txt) files, as well as files from Paratext, Bibl
 To copy files to your device, you can use one of the following methods:
 
 - On Android devices, you can copy files from your desktop computer to Google Drive, and then download them using the Google Drive app for Android.
-- On Android devices, you can also use the [Android File Transfer](https://www.android.com/intl/en_us/filetransfer/) program to directly transfer files to your device. **NOTE: files should be copied to the Documents or Downloads directories, or a subdirectory of these directories.**
+- On Android devices, you can also directly transfer files to your device using one of the following programs:
+
+  - [Android File Transfer](https://www.android.com/intl/en_us/filetransfer/) 
+  - [Superbeam](https://play.google.com/store/apps/details?id=com.majedev.superbeam&hl=en)
+  - [Bluetooth](http://www.dummies.com/how-to/content/how-to-use-bluetooth-to-transfer-files-between-a-c.html) - _Note that bluetooth file transfer does not work for translation documents from OSX._
+  - [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
+
+  **NOTE: document and project files MUST be copied to the Documents or Downloads directories, or a subdirectory of these directories.**
 - On Apple devices, you can use the [Apple File Sharing](https://support.apple.com/en-us/HT201301) capability to directly transfer files to your device.
 
 
