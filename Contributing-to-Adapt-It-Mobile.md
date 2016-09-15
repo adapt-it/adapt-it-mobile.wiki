@@ -10,7 +10,7 @@ If you're a coder, tester, interface designer, or would like to localize Adapt I
 * [Reporting a problem / bug](https://github.com/adapt-it/adapt-it-mobile/wiki/Reporting-a-bug)
 
 ### Developers, Developers, Developers, Developers
-Adapt It Mobile is built using the cross-platform mobile framework [Apache Cordova](https://cordova.apache.org/). We are currently developing versions for Android, iOS and Windows Phone 8.
+Adapt It Mobile is built using the cross-platform mobile framework [Apache Cordova](https://cordova.apache.org/). We are currently developing versions for Android and iOS. Windows UWP is also a possibility if there's enough interest.
 * [Developing Adapt It Mobile on Linux](https://github.com/adapt-it/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Linux)
 * [Developing Adapt It Mobile on OS X](https://github.com/adapt-it/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-OS-X)
 * [Developing Adapt It Mobile on Windows](https://github.com/adapt-it/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Windows)
