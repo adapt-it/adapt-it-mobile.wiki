@@ -14,7 +14,9 @@
 
   Adapt It Mobile currently supports the following file formats:
 
+  - Adapt It desktop (.xml) (this includes the source and target text for the project)
   - [USFM](http://paratext.org/about/usfm) (.sfm)
+  - [USX](https://app.thedigitalbiblelibrary.org/static/docs/usx/index.html) (.usx)
   - Plain text (.txt) with no formatting
 
 4. Click OK to start the export process. Adapt It Mobile will start to export the document to the local device.
