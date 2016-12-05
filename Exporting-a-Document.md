@@ -22,6 +22,6 @@
 4. Click OK to start the export process. Adapt It Mobile will start to export the document to the local device.
 
   - For iOS, documents are saved in the Documents folder for Adapt It Mobile. These can be synched using [iTunes Sharing](https://support.apple.com/en-us/HT201301)
-  - For Android, documents are stored on the SD card (if available) or the Internal Storage, in a directory labeled `AIM_Exports_<language code>`, where `<language code>` is the RFC 5646 language code of the *target language*. These files can be copied over to your computer using the [Android File Transfer utility](https://www.android.com/filetransfer/).
+  - For Android, documents are stored on the SD card (if available) or the Internal Storage -- in a directory labeled `AIM_Exports_<language code>`, where `<language code>` is the RFC 5646 language code of the *target language*. These files can be copied over to your computer using the [Android File Transfer utility](https://www.android.com/filetransfer/).
 
 5. When Adapt It Mobile finishes exporting, an OK button will display. Click the OK button to return to the home page.
