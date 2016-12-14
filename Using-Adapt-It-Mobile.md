@@ -9,7 +9,10 @@ Make sure your mobile device meets the system requirements:
 - Apple iPad, iPod or iPhone running iOS 8.x or later
 - Android device running Android 4.0.x or later
 
-You should upload the documents you want to adapt to the device. You can also upload an existing Adapt It desktop project file if you want to save some time, but it's not necessary to create your translation project.
+You should upload the documents you want to adapt to the device. You can also upload an existing Adapt It desktop project file if you want to save some time, but it's not necessary to create your translation project. If you are looking for a test file to import, you can download one of the following:
+
+- *USFM:* Spanish / Reina-Valera Moderna - [James.usfm](https://raw.githubusercontent.com/pasosdeJesus/biblia_dp/master/ref/reina_valera_moderna_nt/59_James.usfm)
+- *USX:* Any of the [public domain entries on the Digital Bible Library](http://app.thedigitalbiblelibrary.org/entries/public_domain_entries)
 
 ## Installing Adapt It Mobile
 
