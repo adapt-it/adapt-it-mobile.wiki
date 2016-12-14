@@ -20,6 +20,13 @@ To copy files to your device, you can use one of the following methods:
 
 - On Apple devices, you can use the [Apple File Sharing](https://support.apple.com/en-us/HT201301) capability to directly transfer files to your device.
 
+---
+**Tip:** If you are looking for a test file to import, you can download one of the following:
+
+- *USFM:* Spanish / Reina-Valera Moderna - [James.usfm](https://raw.githubusercontent.com/pasosdeJesus/biblia_dp/master/ref/reina_valera_moderna_nt/59_James.usfm)
+- *USX:* Any of the [public domain entries on the Digital Bible Library](http://app.thedigitalbiblelibrary.org/entries/public_domain_entries)
+
+---
 
 ### (optional) Copy the Adapt It desktop project file to your device.
 If you have already created an adaptation project in Adapt It desktop with the same source and target languages you will be using for your adaptation, you can copy the project file from your computer to your mobile device and use it in Adapt It Mobile. The project file is named `AI-ProjectConfiguration.aic` and will be located under the directory:
