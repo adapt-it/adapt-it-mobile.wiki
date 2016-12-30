@@ -29,7 +29,11 @@ Once you have compiled adapt-it-mobile locally (or have downloaded the app from 
   - from the command line: [Instructions](http://developer.android.com/tools/devices/managing-avds-cmdline.html)
 2. From the command line, CD into the adapt-it-mobile directory.
 3. Enter in the following command: `cordova emulate android`.
-4. (Optional) If you have several AVDs set up and you want to run in a particular one, first launch the AVD you want in the AVD Manager (select the AVD, then click the Start... button). Then open a new terminal window and do steps 2 and 3 above.
+
+**Notes**
+
+- If you have several AVDs set up and you want to run in a particular one, first launch the AVD you want in the AVD Manager (select the AVD, then click the Start... button). Then open a new terminal window and do steps 2 and 3 above.
+- To copy test files to / from the emulator device, use the Android Device Monitor. From the command line, type: `monitor`. Once the monitor launches, click on the File Explorer tab on the right pane and navigate to the path `data/data/org.adaptit.adaptitmobile/files/Documents` directory. Click on the right arrow icon to push a file to the device, or the left arrow icon to pull a file off the device.
 
 ### iOS (command line)
 
@@ -51,3 +55,9 @@ Once you have compiled adapt-it-mobile locally (or have downloaded the app from 
 Select one of these simulators from the list.
 3. Click the Play button in the toolbar (the right-pointing triangle) to compile and run the Adapt It Mobile application in the simulator.
 
+**iOS Note**
+To copy files to the device, do the following:
+
+1. Note the directory in the output console (xCode) when AIM is launching. This is listed in a debug output message from the SQLite plugin similar to this: `open full db path: /Users/erik/Library/Developer/CoreSimulator/Devices/726A181A-D7D3-46E9-9259-D0804FE2159E/data/Containers/Data/Application/2D821625-2AEE-4B86-9BF3-D9AF4253D21E/` (the GUIDs and user name will be different). **Copy JUST the path string up to the `/Application/[guid value]` part**.
+2. In the OSX Finder, select the Go/Go to Folder... menu item. Paste in the path string from step 1 to open up the emulator directory.
+3. In that Finder window, open up the Documents subdirectory. This is where you'll be copying the documents and project files to. 
