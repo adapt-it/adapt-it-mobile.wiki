@@ -11,6 +11,8 @@ Click on the area just below the source word. You should see an edit box display
 1. Drag over the words that make up the phrase you want to translate. You should see them highlight in blue as you do so.
 2. Click the Phrase button in the toolbar. You should see the words combine into a single phrase, with a new target edit field just below it. Type in the equivalent phrase in the target language.
 
+![Create a phrase](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/phrase.gif)
+
 ## To move to the next / previous edit field
 
 **Android**
