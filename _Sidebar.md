@@ -29,4 +29,4 @@
 - [Running in an emulator](Running-AIM-in-an-emulator)
 - [Debugging](Debugging-AIM)
 - [Tips and Tricks] (Development-Tips-and-Tricks)
-- [Troubleshooting](Troubleshooting-Development-Work)
+- [Development Troubleshooting](Troubleshooting-Development-Work)
