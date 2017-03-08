@@ -42,4 +42,10 @@ This displays the CordovaLog messages. (If you are using an older version of AIM
 2. `adb shell logcat > log.txt`
 This pipes the console log messages to the file log.txt in the current directory. This does seem to work, but gives you a lot of extra log messages besides those coming from AIM.
 
+*Remote Debugging*
+
+Android also has the option of remote debugging apps through Chrome (and a USB cable attached to the device):
+
+https://developers.google.com/web/tools/chrome-devtools/remote-debugging/
+
 This is as far as I've needed to go; if I need to debug down in iOS I'll add that info here.
