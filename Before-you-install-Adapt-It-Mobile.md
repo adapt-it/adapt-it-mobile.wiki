@@ -23,7 +23,7 @@ To copy files to your device, you can use one of the following methods:
 ---
 **Tip:** If you are looking for a test file to import, you can download one of the following:
 
-- *USFM:* Spanish / Reina-Valera Moderna - [James.usfm](https://raw.githubusercontent.com/pasosdeJesus/biblia_dp/master/ref/reina_valera_moderna_nt/59_James.usfm)
+- *USFM:* Spanish / Reina-Valera Moderna - [James.usfm](https://github.com/pasosdeJesus/biblia_dp/raw/master/ref/reina_valera_geiger_nt/59_James.usfm); or you can download other books from the full NT text here: [https://github.com/pasosdeJesus/biblia_dp/tree/master/ref/reina_valera_geiger_nt](https://github.com/pasosdeJesus/biblia_dp/tree/master/ref/reina_valera_geiger_nt).
 - *USX:* Any of the [public domain entries on the Digital Bible Library](http://app.thedigitalbiblelibrary.org/entries/public_domain_entries)
 
 ---
