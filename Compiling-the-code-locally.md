@@ -6,7 +6,7 @@ Having said that, you can configure AIM to compile and test the code locally, in
 - Test the screen resolutions or on-screen keyboard interactions of a device
 - Test a feature of a device 
 
-###Compiling the code locally
+### Compiling the code locally
 To compile the code locally, you will need to create the platform you want to test on. Perform the following steps to create the platform and compile the code locally:
 
 1. Using the Finder / File Browser / Windows Explorer, copy the ENTIRE directory structure `adapt-it-mobile/www/res` to `adapt-it-mobile/res`. This will make sure the icons and splash screens get copied down to the appropriate platforms. Note that there is a .gitignore clause to ignore this directory -- **it is ONLY for local compiling.**
