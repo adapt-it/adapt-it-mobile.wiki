@@ -14,8 +14,11 @@ If you come across an untranslated or mistranslated string in the user interface
 
 # Localizing the Adapt It Mobile user interface
 
+### No Code option :-) 
+
+**If you are not comfortable making modifications to the code, but would still like to add your language, just let us know. We can perform the following steps for you, and you would only need to provide the localized strings. Thanks!**
+
 ## To add a language
-**Note:** If you are not comfortable making modifications to the code, but would still like to add your language, just let us know. We can perform the following steps for you, and you would only need to provide the localized strings. Thanks!
 
 1. Create a new subfolder under www/locales with the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the language (use the [ISO 639-3 code](https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes) if there is no 2-character ISO 639-1 code defined).
 2. Copy the two files `local.strings` and `translation.json` from the www/locales/dev directory into the newly-created directory.
@@ -57,7 +60,7 @@ For variable replacement, use this form:
 
     {{ tr this key='view.myNewKey' }} 
 
-There are a set of helper methods in the file www/js/utils/HandlebarHelpers.js that will do the localization for you as the handlebars file is being "compiled" to html.
+There are a set of helper methods in the file `www/js/utils/HandlebarHelpers.js` that will do the localization for you as the handlebars file is being "compiled" to html.
 
 ### Localized strings in the javascript code
 There are also some places where localized strings show up in the javascript code. For these, use the i18n.t method:
@@ -67,4 +70,3 @@ There are also some places where localized strings show up in the javascript cod
     var localizedString = i18n.t('view.myNewKey');
     // localized string with variable replacement
     var localizedString = i18next.t('view.myNewKey', {var: myVariable});
-
