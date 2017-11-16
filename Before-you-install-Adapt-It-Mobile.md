@@ -9,7 +9,7 @@ Adapt It Mobile can read text (.txt) files, as well as files from Paratext, Bibl
 
 To copy files to your device, you can use one of the following methods:
 
-- On Android devices, you can copy files from your desktop computer to Google Drive, and then download them using the Google Drive app for Android.
+- On Android devices, you can copy files from your desktop computer to Google Drive, and then download them using either the Google Drive app for Android, or by navigating to https://drive.google.com/ in your mobile browser.
 - On Android devices, you can also directly transfer files to your device using one of the following programs:
 
   - [Android File Transfer](https://www.android.com/intl/en_us/filetransfer/) 
