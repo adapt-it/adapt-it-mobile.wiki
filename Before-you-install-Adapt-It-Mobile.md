@@ -16,7 +16,10 @@ To copy files to your device, you can use one of the following methods:
   - [Superbeam](https://play.google.com/store/apps/details?id=com.majedev.superbeam&hl=en)
   - [ES File Explorer](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
 
-  **NOTE: document and project files MUST be copied to the Documents or Downloads directories, or a subdirectory of these directories.**
+  **NOTES:**
+
+  - To download an entire folder structure, you can follow the instructions posted on this link: http://blog.madadipouya.com/2016/06/19/how-to-download-folder-from-google-drive-in-android-phones/
+  - On Android devices, document and project files MUST be copied to the Documents or Downloads directories, or a subdirectory of these directories.
 
 - On Apple devices, you can use the [Apple File Sharing](https://support.apple.com/en-us/HT201301) capability to directly transfer files to your device.
 
