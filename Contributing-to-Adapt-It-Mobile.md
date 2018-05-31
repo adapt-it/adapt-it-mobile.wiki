@@ -14,11 +14,11 @@ Adapt It Mobile is built using the cross-platform mobile framework [Apache Cordo
 * [Developing Adapt It Mobile on Linux](https://github.com/adapt-it/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Linux)
 * [Developing Adapt It Mobile on OS X](https://github.com/adapt-it/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-OS-X)
 * [Developing Adapt It Mobile on Windows](https://github.com/adapt-it/adapt-it-mobile/wiki/Developing-Adapt-It-Mobile-on-Windows)
-* [Getting Started with the code] (https://github.com/adapt-it/adapt-it-mobile/wiki/Getting-started-with-the-AIM-code)
-* [Compiling locally] (https://github.com/adapt-it/adapt-it-mobile/wiki/Compiling-the-code-locally)
-* [Running in an emulator] (https://github.com/adapt-it/adapt-it-mobile/wiki/Running-AIM-in-an-emulator)
+* [Getting Started with the code](https://github.com/adapt-it/adapt-it-mobile/wiki/Getting-started-with-the-AIM-code)
+* [Compiling locally](https://github.com/adapt-it/adapt-it-mobile/wiki/Compiling-the-code-locally)
+* [Running in an emulator](https://github.com/adapt-it/adapt-it-mobile/wiki/Running-AIM-in-an-emulator)
 * [Debugging](https://github.com/adapt-it/adapt-it-mobile/wiki/Debugging-AIM)
-* [Tips and Tricks] (https://github.com/adapt-it/adapt-it-mobile/wiki/Development-Tips-and-Tricks)
+* [Tips and Tricks](https://github.com/adapt-it/adapt-it-mobile/wiki/Development-Tips-and-Tricks)
 * [Troubleshooting](https://github.com/adapt-it/adapt-it-mobile/wiki/Troubleshooting-Development-Work)
 
 ## Our Philosophy
