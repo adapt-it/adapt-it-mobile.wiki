@@ -28,5 +28,5 @@
 - [Compiling locally](Compiling-the-code-locally)
 - [Running in an emulator](Running-AIM-in-an-emulator)
 - [Debugging](Debugging-AIM)
-- [Tips and Tricks] (Development-Tips-and-Tricks)
+- [Tips and Tricks](Development-Tips-and-Tricks)
 - [Development Troubleshooting](Troubleshooting-Development-Work)
