@@ -2,7 +2,7 @@ Both [Adapt It](http://adapt-it.org/) and [Adapt It Mobile](https://github.com/a
 
 | Feature                    | ![Adapt It](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/computer.png) Adapt It Desktop | ![Adapt It Mobile](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/tablet.png) Adapt It Mobile |
 |----------------------------|---------------------------------|-------------------------------|
-| Platforms | Windows, Linux, OS X | Android, iOS, Windows Mobile |
+| Platforms | Windows, Linux, OS X | Android, iOS |
 | Create a project | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png)|
 | Import / Copy a project | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png)|
 | Import document | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) | ![Yes](https://github.com/adapt-it/adapt-it-mobile/blob/master/docs/checkmark.png) |
