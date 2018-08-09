@@ -2,6 +2,7 @@ We currently have user interface localizations for:
 
 - English (en / default)
 - French (fr)
+- Portuguese (pt)
 - Spanish (es)
 - Tok Pisin (tpi / Papua New Guinea)
 
