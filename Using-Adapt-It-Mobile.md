@@ -1,5 +1,11 @@
 Here you will find step-by-step instructions for setting up Adapt It Mobile on your device.
 
+## Adapt It Mobile 1.0.0 Training videos
+
+For those who prefer their training in video form, we have a set of training videos over here: [https://vimeo.com/album/5368477](https://vimeo.com/album/5368477)
+
+----
+
 ## Before you install
 
 **Full instructions are here: [Before you install](Before-you-install-Adapt-It-Mobile)**
