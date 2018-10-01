@@ -4,18 +4,6 @@
 - [Translation and Adaptation](Translation-and-Adaptation)
 - [Feature Comparison](Feature-Comparison)
 
-**[Using Adapt It Mobile](Using-Adapt-It-Mobile)**
-- [Before you install](Before-you-install-Adapt-It-Mobile)
-- [Installing Adapt It Mobile](Installing-Adapt-It-Mobile)
-- [Creating a new project](Creating-a-new-project)
-- [Copying a project](Copying-a-project)
-- [Importing a document](Importing-a-document)
-- [Searching for a document or chapter to adapt](Searching-for-a-document---chapter)
-- [Adapting from where you left off](Adapting-from-where-you-left-off)
-- [Exporting a document](Exporting-a-Document)
-- [Reporting a problem / bug](Reporting-a-bug)
-- [Changing the User Interface Language](Changing-the-User-Interface-Language)
-
 **[Contributing](Contributing-to-Adapt-It-Mobile)**
 
 - [Localizing the Adapt It Mobile User Interface](Localizing-the-Adapt-It-Mobile-User-Interface)
