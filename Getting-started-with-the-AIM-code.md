@@ -41,8 +41,13 @@ Development efforts will be focused on the files in the **www** directory. This 
 
 - **tpl directory**: this contains the html _templates_ that get compiled into "real" html and swapped in and out of the main index.html page. We use a library called [handlebars.js](http://handlebarsjs.com/) to do the compiling; the work is controlled by the various javascript files in the code.
 
-### Opening the code in Brackets
-We are currently using the open source editor [Brackets](http://brackets.io/) for development, as it fits the workflow for cross-platform web / mobile development pretty well. After installing Brackets -- and setting up your system for developing adapt-it-mobile -- you can open the source code by doing the following:
+### Opening the code in Visual Studio Code
+We are currently using [Visual Studio Code](https://code.visualstudio.com) for Adapt It Mobile development, as Adobe's editor offering Brackets (see below) has been abandoned by Adobe. Visual Studio Code is a bit like the Eclipse IDE -- you need to install the product itself, and then install extensions that make the editor more useful for developing your particular development stack.
+
+In our case, we need to install VS code, and then follow the steps to install the Cordova tools and debug helpers [at this blog link](https://moduscreate.com/blog/ionic-cordova-debug-device-visual-studio-code/).
+
+### *DEPRECATED:* Opening the code in Brackets
+Install [Brackets](http://brackets.io/). Open the source code by doing the following:
 
 1. Launch Brackets.
 
